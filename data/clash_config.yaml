@@ -18,515 +18,115 @@ dns:
     - 114.114.114.114
 
 proxies:
-  - name: "🇺🇸 美国 209.97.150.167:3128 [HTTP]"
-    type: http
-    server: 209.97.150.167
-    port: 3128
-    udp: true
-  - name: "🇺🇸 美国 198.199.86.11:3128 [HTTP]"
-    type: http
-    server: 198.199.86.11
-    port: 3128
-    udp: true
-  - name: "🇨🇳 北京 123.119.192.210:8888 [HTTP]"
-    type: http
-    server: 123.119.192.210
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 123.121.101.85:8888 [HTTP]"
-    type: http
-    server: 123.121.101.85
-    port: 8888
-    udp: true
-  - name: "🇨🇦 加拿大 159.203.61.169:3128 [HTTP]"
-    type: http
-    server: 159.203.61.169
-    port: 3128
-    udp: true
-  - name: "🇨🇳 北京 114.246.207.179:8888 [HTTP]"
-    type: http
-    server: 114.246.207.179
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 123.121.127.248:8888 [HTTP]"
-    type: http
-    server: 123.121.127.248
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 120.136.23.176:8800 [HTTP]"
-    type: http
-    server: 120.136.23.176
-    port: 8800
-    udp: true
-  - name: "🇨🇳 北京 111.201.126.240:8888 [HTTP]"
-    type: http
-    server: 111.201.126.240
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 111.201.122.100:8888 [HTTP]"
-    type: http
-    server: 111.201.122.100
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 111.201.121.188:8888 [HTTP]"
-    type: http
-    server: 111.201.121.188
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 123.115.236.45:8888 [HTTP]"
-    type: http
-    server: 123.115.236.45
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 123.121.116.218:8888 [HTTP]"
-    type: http
-    server: 123.121.116.218
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 111.201.123.3:8888 [HTTP]"
-    type: http
-    server: 111.201.123.3
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 114.244.212.147:8888 [HTTP]"
-    type: http
-    server: 114.244.212.147
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 111.192.61.33:8888 [HTTP]"
-    type: http
-    server: 111.192.61.33
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 123.112.222.60:8888 [HTTP]"
-    type: http
-    server: 123.112.222.60
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 123.115.209.37:8888 [HTTP]"
-    type: http
-    server: 123.115.209.37
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 111.201.123.20:8888 [HTTP]"
-    type: http
-    server: 111.201.123.20
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 123.115.230.109:8888 [HTTP]"
-    type: http
-    server: 123.115.230.109
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 123.121.131.39:8888 [HTTP]"
-    type: http
-    server: 123.121.131.39
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 111.192.17.85:8888 [HTTP]"
-    type: http
-    server: 111.192.17.85
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 111.201.126.122:8888 [HTTP]"
-    type: http
-    server: 111.201.126.122
-    port: 8888
-    udp: true
-  - name: "🇨🇳 广东 117.190.42.158:7777 [HTTP]"
-    type: http
-    server: 117.190.42.158
-    port: 7777
-    udp: true
-  - name: "🇨🇳 北京 123.121.134.152:8888 [HTTP]"
-    type: http
-    server: 123.121.134.152
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 111.192.28.24:8888 [HTTP]"
-    type: http
-    server: 111.192.28.24
-    port: 8888
-    udp: true
-  - name: "🇨🇳 浙江 118.31.2.38:8999 [HTTP]"
-    type: http
-    server: 118.31.2.38
-    port: 8999
-    udp: true
-  - name: "🇨🇳 北京 123.121.138.138:8888 [HTTP]"
-    type: http
-    server: 123.121.138.138
-    port: 8888
-    udp: true
-  - name: "🇹🇼 台湾 114.34.145.135:8080 [HTTP]"
-    type: http
-    server: 114.34.145.135
-    port: 8080
-    udp: true
-  - name: "🇺🇸 美国 50.238.106.26:3128 [HTTP]"
-    type: http
-    server: 50.238.106.26
-    port: 3128
-    udp: true
-  - name: "🇨🇳 北京 123.121.122.203:8888 [HTTP]"
-    type: http
-    server: 123.121.122.203
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 114.253.67.30:8888 [HTTP]"
-    type: http
-    server: 114.253.67.30
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 114.254.50.184:8888 [HTTP]"
-    type: http
-    server: 114.254.50.184
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 111.201.124.143:8888 [HTTP]"
-    type: http
-    server: 111.201.124.143
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 111.192.47.218:8888 [HTTP]"
-    type: http
-    server: 111.192.47.218
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 114.248.85.85:8888 [HTTP]"
-    type: http
-    server: 114.248.85.85
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 111.201.125.230:8888 [HTTP]"
-    type: http
-    server: 111.201.125.230
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 123.112.221.171:8888 [HTTP]"
-    type: http
-    server: 123.112.221.171
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 120.136.23.176:9480 [HTTP]"
-    type: http
-    server: 120.136.23.176
-    port: 9480
-    udp: true
-  - name: "🇨🇳 北京 123.121.123.216:8888 [HTTP]"
-    type: http
-    server: 123.121.123.216
-    port: 8888
-    udp: true
-  - name: "🇯🇵 日本 158.101.152.7:7890 [HTTP]"
-    type: http
-    server: 158.101.152.7
-    port: 7890
-    udp: true
-  - name: "🇨🇳 北京 123.113.145.88:8888 [HTTP]"
-    type: http
-    server: 123.113.145.88
-    port: 8888
-    udp: true
-  - name: "🇺🇸 美国 138.68.60.8:3128 [HTTP]"
-    type: http
-    server: 138.68.60.8
-    port: 3128
-    udp: true
-  - name: "🇨🇳 北京 120.136.23.176:80 [HTTP]"
-    type: http
-    server: 120.136.23.176
-    port: 80
-    udp: true
-  - name: "🇨🇳 北京 123.113.152.176:8888 [HTTP]"
-    type: http
-    server: 123.113.152.176
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 111.201.120.78:8888 [HTTP]"
-    type: http
-    server: 111.201.120.78
-    port: 8888
-    udp: true
-  - name: "🇨🇳 北京 101.251.204.174:8080 [HTTP]"
-    type: http
-    server: 101.251.204.174
-    port: 8080
-    udp: true
-  - name: "🇨🇳 广西 219.148.171.178:9445 [HTTP]"
-    type: http
-    server: 219.148.171.178
-    port: 9445
-    udp: true
-  - name: "🇨🇳 北京 123.57.213.24:3539 [HTTP]"
-    type: http
-    server: 123.57.213.24
-    port: 3539
-    udp: true
-  - name: "🇺🇸 美国 20.98.234.24:8080 [HTTP]"
-    type: http
-    server: 20.98.234.24
-    port: 8080
-    udp: true
-  - name: "🇬🇧 英国 134.209.29.120:3128 [HTTP]"
-    type: http
-    server: 134.209.29.120
-    port: 3128
-    udp: true
-  - name: "🇨🇳 北京 111.192.59.105:8888 [HTTP]"
-    type: http
-    server: 111.192.59.105
-    port: 8888
-    udp: true
-  - name: "🇭🇰 香港 176.111.37.5:39811 [HTTP]"
-    type: http
-    server: 176.111.37.5
-    port: 39811
-    udp: true
-  - name: "🇭🇰 香港 45.155.226.177:3128 [HTTP]"
-    type: http
-    server: 45.155.226.177
-    port: 3128
-    udp: true
-  - name: "🇨🇿 捷克 185.100.197.58:8080 [HTTP]"
-    type: http
-    server: 185.100.197.58
-    port: 8080
-    udp: true
-  - name: "🇫🇷 法国 91.134.141.4:3128 [HTTP]"
-    type: http
-    server: 91.134.141.4
-    port: 3128
-    udp: true
-  - name: "🇨🇳 北京 123.113.149.18:8888 [HTTP]"
-    type: http
-    server: 123.113.149.18
-    port: 8888
-    udp: true
-  - name: "🇩🇪 德国 51.224.131.122:7048 [HTTP]"
-    type: http
-    server: 51.224.131.122
-    port: 7048
-    udp: true
-  - name: "🇷🇺 俄罗斯 193.124.33.31:2052 [HTTP]"
-    type: http
-    server: 193.124.33.31
-    port: 2052
-    udp: true
-  - name: "🇨🇳 北京 111.201.125.248:8888 [HTTP]"
-    type: http
-    server: 111.201.125.248
-    port: 8888
-    udp: true
-  - name: "🇸🇬 新加坡 68.183.226.190:9090 [HTTP]"
-    type: http
-    server: 68.183.226.190
-    port: 9090
-    udp: true
-  - name: "🇨🇳 北京 123.115.143.194:8888 [HTTP]"
-    type: http
-    server: 123.115.143.194
-    port: 8888
-    udp: true
-  - name: "🇭🇰 香港 43.161.205.36:80 [HTTP]"
-    type: http
-    server: 43.161.205.36
-    port: 80
-    udp: true
-  - name: "🇻🇳 越南 171.253.93.127:2087 [HTTP]"
-    type: http
-    server: 171.253.93.127
-    port: 2087
-    udp: true
-  - name: "🇻🇳 越南 103.28.37.131:3128 [HTTP]"
-    type: http
-    server: 103.28.37.131
-    port: 3128
-    udp: true
-  - name: "🇭🇰 香港 43.155.62.157:443 [HTTP]"
-    type: http
-    server: 43.155.62.157
-    port: 443
-    udp: true
-  - name: "🇮🇳 印度 139.59.1.14:8080 [HTTP]"
-    type: http
-    server: 139.59.1.14
-    port: 8080
-    udp: true
-  - name: "🇸🇬 新加坡 128.199.202.122:8080 [HTTP]"
-    type: http
-    server: 128.199.202.122
-    port: 8080
-    udp: true
-  - name: "🇩🇪 德国 103.237.102.191:11111 [HTTP]"
-    type: http
-    server: 103.237.102.191
-    port: 11111
-    udp: true
-  - name: "🇮🇳 印度 20.235.56.94:8080 [HTTP]"
-    type: http
-    server: 20.235.56.94
-    port: 8080
-    udp: true
-  - name: "🇮🇩 印尼 103.130.61.61:8081 [HTTP]"
-    type: http
-    server: 103.130.61.61
-    port: 8081
-    udp: true
-  - name: "🇫🇮 芬兰 185.247.141.86:3128 [HTTP]"
-    type: http
-    server: 185.247.141.86
-    port: 3128
-    udp: true
-  - name: "🇩🇪 德国 161.35.70.249:80 [HTTP]"
-    type: http
-    server: 161.35.70.249
-    port: 80
-    udp: true
-  - name: "🇦🇺 澳大利亚 210.8.69.103:808 [HTTP]"
-    type: http
-    server: 210.8.69.103
-    port: 808
-    udp: true
-  - name: "🇮🇩 印尼 182.253.73.13:443 [HTTP]"
-    type: http
-    server: 182.253.73.13
-    port: 443
-    udp: true
-  - name: "🇨🇳 北京 114.246.198.238:8888 [HTTP]"
-    type: http
-    server: 114.246.198.238
-    port: 8888
-    udp: true
-  - name: "🇸🇦 沙特阿拉伯 130.110.103.245:3128 [HTTP]"
-    type: http
-    server: 130.110.103.245
-    port: 3128
-    udp: true
-  - name: "🇦🇷 阿根廷 187.102.219.64:999 [HTTP]"
-    type: http
-    server: 187.102.219.64
-    port: 999
-    udp: true
-  - name: "🇵🇰 巴基斯坦 110.38.233.122:8080 [HTTP]"
-    type: http
-    server: 110.38.233.122
-    port: 8080
-    udp: true
-  - name: "🇨🇭 瑞士 185.191.239.248:3128 [HTTP]"
-    type: http
-    server: 185.191.239.248
-    port: 3128
-    udp: true
-  - name: "🇯🇵 日本 139.162.78.109:3128 [HTTP]"
-    type: http
+  - name: "🇯🇵 日本 139.162.78.109:1080 [SOCKS5]"
+    type: socks5
     server: 139.162.78.109
-    port: 3128
+    port: 1080
     udp: true
-  - name: "🇨🇳 北京 123.112.220.78:8888 [HTTP]"
-    type: http
-    server: 123.112.220.78
-    port: 8888
-    udp: true
-  - name: "🇹🇭 泰国 180.180.156.68:80 [HTTP]"
-    type: http
-    server: 180.180.156.68
-    port: 80
-    udp: true
-  - name: "🇵🇭 菲律宾 180.191.143.33:8081 [HTTP]"
-    type: http
-    server: 180.191.143.33
-    port: 8081
-    udp: true
-  - name: "🇨🇳 北京 111.192.57.58:8888 [HTTP]"
-    type: http
-    server: 111.192.57.58
-    port: 8888
-    udp: true
-  - name: "🇵🇰 巴基斯坦 119.73.109.210:8080 [HTTP]"
-    type: http
-    server: 119.73.109.210
-    port: 8080
-    udp: true
-  - name: "🇻🇳 越南 103.81.86.170:8888 [HTTP]"
-    type: http
-    server: 103.81.86.170
-    port: 8888
-    udp: true
-  - name: "🇹🇭 泰国 182.53.202.228:80 [HTTP]"
-    type: http
-    server: 182.53.202.228
-    port: 80
-    udp: true
-  - name: "🌐 海外 190.12.150.244:999 [HTTP]"
-    type: http
-    server: 190.12.150.244
-    port: 999
-    udp: true
-  - name: "🇺🇸 美国 216.125.18.67:3128 [HTTP]"
-    type: http
-    server: 216.125.18.67
-    port: 3128
-    udp: true
-  - name: "🇫🇷 法国 51.68.102.5:3128 [HTTP]"
-    type: http
-    server: 51.68.102.5
-    port: 3128
-    udp: true
-  - name: "🇸🇬 新加坡 4.144.146.21:80 [HTTP]"
-    type: http
-    server: 4.144.146.21
-    port: 80
-    udp: true
-  - name: "🇨🇲 喀麦隆 102.244.78.61:8084 [HTTP]"
-    type: http
-    server: 102.244.78.61
-    port: 8084
-    udp: true
-  - name: "🌐 海外 154.59.56.73:999 [HTTP]"
-    type: http
-    server: 154.59.56.73
-    port: 999
-    udp: true
-  - name: "🇺🇸 美国 34.43.46.91:443 [HTTP]"
-    type: http
-    server: 34.43.46.91
-    port: 443
-    udp: true
-  - name: "🇻🇳 越南 42.112.14.230:2030 [HTTP]"
-    type: http
-    server: 42.112.14.230
-    port: 2030
-    udp: true
-  - name: "🇸🇬 新加坡 8.219.97.248:80 [HTTP]"
-    type: http
-    server: 8.219.97.248
-    port: 80
-    udp: true
-  - name: "🇦🇷 阿根廷 190.123.83.137:999 [HTTP]"
-    type: http
-    server: 190.123.83.137
-    port: 999
-    udp: true
-  - name: "🇩🇪 德国 104.105.4.195:10001 [HTTP]"
-    type: http
-    server: 104.105.4.195
-    port: 10001
-    udp: true
-  - name: "🇩🇪 德国 104.111.32.26:10002 [HTTP]"
-    type: http
-    server: 104.111.32.26
-    port: 10002
-    udp: true
-  - name: "🇩🇪 德国 104.111.32.26:10001 [HTTP]"
-    type: http
-    server: 104.111.32.26
-    port: 10001
+  - name: "🇩🇪 德国 161.35.70.249:1080 [SOCKS5]"
+    type: socks5
+    server: 161.35.70.249
+    port: 1080
     udp: true
   - name: "🇺🇸 美国 138.68.60.8:1080 [SOCKS5]"
     type: socks5
     server: 138.68.60.8
     port: 1080
+    udp: true
+  - name: "🇫🇮 芬兰 151.243.208.159:1080 [SOCKS5]"
+    type: socks5
+    server: 151.243.208.159
+    port: 1080
+    udp: true
+  - name: "🇺🇸 美国 209.50.255.91:1080 [SOCKS5]"
+    type: socks5
+    server: 209.50.255.91
+    port: 1080
+    udp: true
+  - name: "🇺🇸 美国 107.174.30.93:1080 [SOCKS5]"
+    type: socks5
+    server: 107.174.30.93
+    port: 1080
+    udp: true
+  - name: "🇺🇸 美国 69.55.49.177:38182 [SOCKS5]"
+    type: socks5
+    server: 69.55.49.177
+    port: 38182
+    udp: true
+  - name: "🇱🇻 拉脱维亚 45.158.169.36:8443 [SOCKS5]"
+    type: socks5
+    server: 45.158.169.36
+    port: 8443
+    udp: true
+  - name: "🇫🇮 芬兰 65.109.184.151:8443 [SOCKS5]"
+    type: socks5
+    server: 65.109.184.151
+    port: 8443
+    udp: true
+  - name: "🇧🇬 保加利亚 194.182.178.90:1080 [SOCKS5]"
+    type: socks5
+    server: 194.182.178.90
+    port: 1080
+    udp: true
+  - name: "🇻🇳 越南 171.253.91.148:1054 [SOCKS5]"
+    type: socks5
+    server: 171.253.91.148
+    port: 1054
+    udp: true
+  - name: "🇸🇪 瑞典 31.77.18.217:10000 [SOCKS5]"
+    type: socks5
+    server: 31.77.18.217
+    port: 10000
+    udp: true
+  - name: "🇵🇰 巴基斯坦 58.27.213.133:1080 [SOCKS5]"
+    type: socks5
+    server: 58.27.213.133
+    port: 1080
+    udp: true
+  - name: "🇮🇩 印尼 110.76.144.112:1080 [SOCKS5]"
+    type: socks5
+    server: 110.76.144.112
+    port: 1080
+    udp: true
+  - name: "🇰🇷 韩国 59.11.209.162:1080 [SOCKS5]"
+    type: socks5
+    server: 59.11.209.162
+    port: 1080
+    udp: true
+  - name: "🇫🇮 芬兰 185.247.141.86:1080 [SOCKS5]"
+    type: socks5
+    server: 185.247.141.86
+    port: 1080
+    udp: true
+  - name: "🇳🇱 荷兰 5.255.103.55:1080 [SOCKS5]"
+    type: socks5
+    server: 5.255.103.55
+    port: 1080
+    udp: true
+  - name: "🇻🇳 越南 113.160.188.21:1080 [SOCKS5]"
+    type: socks5
+    server: 113.160.188.21
+    port: 1080
+    udp: true
+  - name: "🇬🇧 英国 81.168.119.85:443 [SOCKS5]"
+    type: socks5
+    server: 81.168.119.85
+    port: 443
+    udp: true
+  - name: "🇯🇵 日本 43.133.21.24:3001 [SOCKS5]"
+    type: socks5
+    server: 43.133.21.24
+    port: 3001
+    udp: true
+  - name: "🇺🇸 美国 198.199.86.11:1080 [SOCKS5]"
+    type: socks5
+    server: 198.199.86.11
+    port: 1080
+    udp: true
+  - name: "🇧🇩 孟加拉 27.131.14.9:1088 [SOCKS5]"
+    type: socks5
+    server: 27.131.14.9
+    port: 1088
     udp: true
   - name: "🇺🇸 美国 209.97.150.167:1080 [SOCKS5]"
     type: socks5
@@ -538,259 +138,19 @@ proxies:
     server: 159.203.61.169
     port: 1080
     udp: true
-  - name: "🇺🇸 美国 104.238.100.115:45314 [SOCKS5]"
+  - name: "🇻🇳 越南 27.69.71.254:1033 [SOCKS5]"
     type: socks5
-    server: 104.238.100.115
-    port: 45314
+    server: 27.69.71.254
+    port: 1033
     udp: true
-  - name: "🇮🇩 印尼 110.76.144.112:1080 [SOCKS5]"
+  - name: "🇻🇳 越南 27.69.70.18:1073 [SOCKS5]"
     type: socks5
-    server: 110.76.144.112
-    port: 1080
+    server: 27.69.70.18
+    port: 1073
     udp: true
-  - name: "🇺🇸 美国 198.199.86.11:1080 [SOCKS5]"
+  - name: "🇵🇰 巴基斯坦 27.54.121.90:1080 [SOCKS5]"
     type: socks5
-    server: 198.199.86.11
-    port: 1080
-    udp: true
-  - name: "🇩🇪 德国 116.202.32.250:1085 [SOCKS5]"
-    type: socks5
-    server: 116.202.32.250
-    port: 1085
-    udp: true
-  - name: "🇩🇪 德国 49.12.188.170:3001 [SOCKS5]"
-    type: socks5
-    server: 49.12.188.170
-    port: 3001
-    udp: true
-  - name: "🇨🇳 北京 116.147.56.246:7890 [SOCKS5]"
-    type: socks5
-    server: 116.147.56.246
-    port: 7890
-    udp: true
-  - name: "🇷🇺 俄罗斯 95.83.154.186:1080 [SOCKS5]"
-    type: socks5
-    server: 95.83.154.186
-    port: 1080
-    udp: true
-  - name: "🇧🇩 孟加拉 27.131.14.9:1088 [SOCKS5]"
-    type: socks5
-    server: 27.131.14.9
-    port: 1088
-    udp: true
-  - name: "🇸🇬 新加坡 128.199.202.122:1080 [SOCKS5]"
-    type: socks5
-    server: 128.199.202.122
-    port: 1080
-    udp: true
-  - name: "🇺🇸 美国 69.55.49.177:38182 [SOCKS5]"
-    type: socks5
-    server: 69.55.49.177
-    port: 38182
-    udp: true
-  - name: "🇬🇧 英国 134.209.29.120:1080 [SOCKS5]"
-    type: socks5
-    server: 134.209.29.120
-    port: 1080
-    udp: true
-  - name: "🇯🇵 日本 139.162.78.109:1080 [SOCKS5]"
-    type: socks5
-    server: 139.162.78.109
-    port: 1080
-    udp: true
-  - name: "🇺🇸 美国 107.174.30.94:1080 [SOCKS5]"
-    type: socks5
-    server: 107.174.30.94
-    port: 1080
-    udp: true
-  - name: "🇺🇸 美国 107.174.30.93:1080 [SOCKS5]"
-    type: socks5
-    server: 107.174.30.93
-    port: 1080
-    udp: true
-  - name: "🇨🇳 广东 59.37.168.32:2000 [SOCKS5]"
-    type: socks5
-    server: 59.37.168.32
-    port: 2000
-    udp: true
-  - name: "🇺🇸 美国 20.83.154.79:7070 [SOCKS5]"
-    type: socks5
-    server: 20.83.154.79
-    port: 7070
-    udp: true
-  - name: "🇮🇳 印度 139.59.1.14:1080 [SOCKS5]"
-    type: socks5
-    server: 139.59.1.14
-    port: 1080
-    udp: true
-  - name: "🇯🇵 日本 43.167.209.118:2290 [SOCKS5]"
-    type: socks5
-    server: 43.167.209.118
-    port: 2290
-    udp: true
-  - name: "🇰🇷 韩国 59.11.209.162:1080 [SOCKS5]"
-    type: socks5
-    server: 59.11.209.162
-    port: 1080
-    udp: true
-  - name: "🇩🇪 德国 116.202.32.250:1084 [SOCKS5]"
-    type: socks5
-    server: 116.202.32.250
-    port: 1084
-    udp: true
-  - name: "🇩🇪 德国 161.35.70.249:1080 [SOCKS5]"
-    type: socks5
-    server: 161.35.70.249
-    port: 1080
-    udp: true
-  - name: "🇨🇳 广东 221.176.85.225:1080 [SOCKS5]"
-    type: socks5
-    server: 221.176.85.225
-    port: 1080
-    udp: true
-  - name: "🇨🇳 广东 221.176.85.229:1080 [SOCKS5]"
-    type: socks5
-    server: 221.176.85.229
-    port: 1080
-    udp: true
-  - name: "🇷🇺 俄罗斯 95.83.152.62:1080 [SOCKS5]"
-    type: socks5
-    server: 95.83.152.62
-    port: 1080
-    udp: true
-  - name: "🇱🇻 拉脱维亚 195.135.255.98:1080 [SOCKS5]"
-    type: socks5
-    server: 195.135.255.98
-    port: 1080
-    udp: true
-  - name: "🇧🇩 孟加拉 119.148.20.109:22122 [SOCKS5]"
-    type: socks5
-    server: 119.148.20.109
-    port: 22122
-    udp: true
-  - name: "🇮🇩 印尼 36.92.193.99:1080 [SOCKS5]"
-    type: socks5
-    server: 36.92.193.99
-    port: 1080
-    udp: true
-  - name: "🇵🇰 巴基斯坦 119.73.109.210:1080 [SOCKS5]"
-    type: socks5
-    server: 119.73.109.210
-    port: 1080
-    udp: true
-  - name: "🇰🇷 韩国 182.231.145.236:1080 [SOCKS5]"
-    type: socks5
-    server: 182.231.145.236
-    port: 1080
-    udp: true
-  - name: "🇨🇳 北京 39.106.165.196:1080 [SOCKS5]"
-    type: socks5
-    server: 39.106.165.196
-    port: 1080
-    udp: true
-  - name: "🇨🇭 瑞士 91.92.155.207:1080 [SOCKS5]"
-    type: socks5
-    server: 91.92.155.207
-    port: 1080
-    udp: true
-  - name: "🇯🇵 日本 101.36.104.239:10808 [SOCKS5]"
-    type: socks5
-    server: 101.36.104.239
-    port: 10808
-    udp: true
-  - name: "🇷🇺 俄罗斯 84.253.122.42:1080 [SOCKS5]"
-    type: socks5
-    server: 84.253.122.42
-    port: 1080
-    udp: true
-  - name: "🇺🇸 美国 72.131.213.139:1080 [SOCKS5]"
-    type: socks5
-    server: 72.131.213.139
-    port: 1080
-    udp: true
-  - name: "🇻🇳 越南 180.93.102.159:40008 [SOCKS5]"
-    type: socks5
-    server: 180.93.102.159
-    port: 40008
-    udp: true
-  - name: "🇺🇸 美国 8.40.19.133:1080 [SOCKS5]"
-    type: socks5
-    server: 8.40.19.133
-    port: 1080
-    udp: true
-  - name: "🇷🇺 俄罗斯 91.151.195.138:1080 [SOCKS5]"
-    type: socks5
-    server: 91.151.195.138
-    port: 1080
-    udp: true
-  - name: "🇳🇱 荷兰 5.255.103.55:1080 [SOCKS5]"
-    type: socks5
-    server: 5.255.103.55
-    port: 1080
-    udp: true
-  - name: "🌐 海外 130.255.94.32:5080 [SOCKS5]"
-    type: socks5
-    server: 130.255.94.32
-    port: 5080
-    udp: true
-  - name: "🇰🇭 柬埔寨 124.248.191.83:1080 [SOCKS5]"
-    type: socks5
-    server: 124.248.191.83
-    port: 1080
-    udp: true
-  - name: "🇲🇽 墨西哥 179.238.66.70:1080 [SOCKS5]"
-    type: socks5
-    server: 179.238.66.70
-    port: 1080
-    udp: true
-  - name: "🇺🇦 乌克兰 46.174.121.3:8090 [SOCKS5]"
-    type: socks5
-    server: 46.174.121.3
-    port: 8090
-    udp: true
-  - name: "🇯🇵 日本 103.13.19.219:10808 [SOCKS5]"
-    type: socks5
-    server: 103.13.19.219
-    port: 10808
-    udp: true
-  - name: "🇮🇳 印度 103.176.187.228:9090 [SOCKS5]"
-    type: socks5
-    server: 103.176.187.228
-    port: 9090
-    udp: true
-  - name: "🇷🇺 俄罗斯 134.19.149.8:1080 [SOCKS5]"
-    type: socks5
-    server: 134.19.149.8
-    port: 1080
-    udp: true
-  - name: "🇧🇷 巴西 177.69.198.219:1080 [SOCKS5]"
-    type: socks5
-    server: 177.69.198.219
-    port: 1080
-    udp: true
-  - name: "🇮🇩 印尼 103.158.97.243:1080 [SOCKS5]"
-    type: socks5
-    server: 103.158.97.243
-    port: 1080
-    udp: true
-  - name: "🇻🇳 越南 115.74.200.4:1080 [SOCKS5]"
-    type: socks5
-    server: 115.74.200.4
-    port: 1080
-    udp: true
-  - name: "🇦🇹 奥地利 194.182.187.78:1080 [SOCKS5]"
-    type: socks5
-    server: 194.182.187.78
-    port: 1080
-    udp: true
-  - name: "🇨🇳 江苏 222.184.87.123:8989 [SOCKS5]"
-    type: socks5
-    server: 222.184.87.123
-    port: 8989
-    udp: true
-  - name: "🇷🇺 俄罗斯 82.116.60.184:1080 [SOCKS5]"
-    type: socks5
-    server: 82.116.60.184
+    server: 27.54.121.90
     port: 1080
     udp: true
   - name: "🇭🇰 香港 123.58.219.171:10808 [SOCKS5]"
@@ -798,9 +158,44 @@ proxies:
     server: 123.58.219.171
     port: 10808
     udp: true
-  - name: "🇰🇭 柬埔寨 203.189.135.105:1080 [SOCKS5]"
+  - name: "🇻🇳 越南 171.253.90.204:1041 [SOCKS5]"
     type: socks5
-    server: 203.189.135.105
+    server: 171.253.90.204
+    port: 1041
+    udp: true
+  - name: "🇻🇳 越南 171.253.93.127:1092 [SOCKS5]"
+    type: socks5
+    server: 171.253.93.127
+    port: 1092
+    udp: true
+  - name: "🇻🇳 越南 171.253.90.204:1109 [SOCKS5]"
+    type: socks5
+    server: 171.253.90.204
+    port: 1109
+    udp: true
+  - name: "🇵🇰 巴基斯坦 182.184.30.96:1080 [SOCKS5]"
+    type: socks5
+    server: 182.184.30.96
+    port: 1080
+    udp: true
+  - name: "🇱🇻 拉脱维亚 195.13.182.211:8080 [SOCKS5]"
+    type: socks5
+    server: 195.13.182.211
+    port: 8080
+    udp: true
+  - name: "🇰🇷 韩国 121.169.46.116:1090 [SOCKS5]"
+    type: socks5
+    server: 121.169.46.116
+    port: 1090
+    udp: true
+  - name: "🇺🇸 美国 20.83.154.79:7070 [SOCKS5]"
+    type: socks5
+    server: 20.83.154.79
+    port: 7070
+    udp: true
+  - name: "🇬🇧 英国 134.209.29.120:1080 [SOCKS5]"
+    type: socks5
+    server: 134.209.29.120
     port: 1080
     udp: true
   - name: "🇬🇧 英国 194.180.158.62:1080 [SOCKS5]"
@@ -808,69 +203,79 @@ proxies:
     server: 194.180.158.62
     port: 1080
     udp: true
-  - name: "🇷🇺 俄罗斯 109.194.174.104:1080 [SOCKS5]"
+  - name: "🇰🇭 柬埔寨 124.248.177.44:1080 [SOCKS5]"
     type: socks5
-    server: 109.194.174.104
+    server: 124.248.177.44
     port: 1080
     udp: true
-  - name: "🇷🇺 俄罗斯 91.185.49.22:1080 [SOCKS5]"
+  - name: "🇺🇸 美国 138.2.216.186:1080 [SOCKS5]"
     type: socks5
-    server: 91.185.49.22
+    server: 138.2.216.186
     port: 1080
     udp: true
-  - name: "🇯🇵 日本 101.36.104.46:10808 [SOCKS5]"
+  - name: "🇻🇳 越南 171.253.90.204:1098 [SOCKS5]"
     type: socks5
-    server: 101.36.104.46
-    port: 10808
+    server: 171.253.90.204
+    port: 1098
     udp: true
-  - name: "🇩🇪 德国 2.28.105.45:8888 [SOCKS5]"
+  - name: "🇮🇩 印尼 223.25.109.146:8199 [SOCKS5]"
     type: socks5
-    server: 2.28.105.45
-    port: 8888
+    server: 223.25.109.146
+    port: 8199
     udp: true
-  - name: "🇵🇱 波兰 57.128.249.250:9052 [SOCKS5]"
+  - name: "🇷🇺 俄罗斯 212.46.215.90:1080 [SOCKS5]"
     type: socks5
-    server: 57.128.249.250
-    port: 9052
-    udp: true
-  - name: "🇩🇪 德国 88.198.69.51:1111 [SOCKS5]"
-    type: socks5
-    server: 88.198.69.51
-    port: 1111
-    udp: true
-  - name: "🇩🇪 德国 49.13.22.249:10808 [SOCKS5]"
-    type: socks5
-    server: 49.13.22.249
-    port: 10808
-    udp: true
-  - name: "🇩🇪 德国 91.107.179.68:10809 [SOCKS5]"
-    type: socks5
-    server: 91.107.179.68
-    port: 10809
-    udp: true
-  - name: "🇳🇱 荷兰 129.101.121.240:8080 [SOCKS5]"
-    type: socks5
-    server: 129.101.121.240
-    port: 8080
-    udp: true
-  - name: "🇩🇪 德国 88.198.69.51:1090 [SOCKS5]"
-    type: socks5
-    server: 88.198.69.51
-    port: 1090
-    udp: true
-  - name: "🇰🇷 韩国 183.106.215.208:1080 [SOCKS5]"
-    type: socks5
-    server: 183.106.215.208
+    server: 212.46.215.90
     port: 1080
     udp: true
-  - name: "🇹🇷 土耳其 87.76.138.49:1080 [SOCKS5]"
+  - name: "🇸🇬 新加坡 128.199.202.122:1080 [SOCKS5]"
     type: socks5
-    server: 87.76.138.49
+    server: 128.199.202.122
     port: 1080
     udp: true
-  - name: "🇮🇩 印尼 103.158.96.36:1080 [SOCKS5]"
+  - name: "🇵🇱 波兰 109.95.175.64:1080 [SOCKS5]"
     type: socks5
-    server: 103.158.96.36
+    server: 109.95.175.64
+    port: 1080
+    udp: true
+  - name: "🇮🇳 印度 139.59.1.14:1080 [SOCKS5]"
+    type: socks5
+    server: 139.59.1.14
+    port: 1080
+    udp: true
+  - name: "🇻🇳 越南 171.253.90.204:1064 [SOCKS5]"
+    type: socks5
+    server: 171.253.90.204
+    port: 1064
+    udp: true
+  - name: "🇭🇰 香港 103.119.1.160:5555 [SOCKS5]"
+    type: socks5
+    server: 103.119.1.160
+    port: 5555
+    udp: true
+  - name: "🇨🇳 北京 39.106.165.196:1080 [SOCKS5]"
+    type: socks5
+    server: 39.106.165.196
+    port: 1080
+    udp: true
+  - name: "🇺🇸 美国 208.92.216.54:1080 [SOCKS5]"
+    type: socks5
+    server: 208.92.216.54
+    port: 1080
+    udp: true
+  - name: "🇩🇪 德国 46.232.249.209:40001 [SOCKS5]"
+    type: socks5
+    server: 46.232.249.209
+    port: 40001
+    udp: true
+  - name: "🇷🇺 俄罗斯 45.150.9.155:40000 [SOCKS5]"
+    type: socks5
+    server: 45.150.9.155
+    port: 40000
+    udp: true
+  - name: "🇷🇴 罗马尼亚 185.100.85.64:1080 [SOCKS5]"
+    type: socks5
+    server: 185.100.85.64
     port: 1080
     udp: true
   - name: "🇩🇪 德国 49.13.22.249:10805 [SOCKS5]"
@@ -878,10 +283,700 @@ proxies:
     server: 49.13.22.249
     port: 10805
     udp: true
+  - name: "🇮🇩 印尼 103.236.190.197:1080 [SOCKS5]"
+    type: socks5
+    server: 103.236.190.197
+    port: 1080
+    udp: true
+  - name: "🇹🇷 土耳其 87.76.138.49:1080 [SOCKS5]"
+    type: socks5
+    server: 87.76.138.49
+    port: 1080
+    udp: true
   - name: "🇺🇸 美国 64.62.182.172:1080 [SOCKS5]"
     type: socks5
     server: 64.62.182.172
     port: 1080
+    udp: true
+  - name: "🇰🇷 韩国 183.106.215.208:1080 [SOCKS5]"
+    type: socks5
+    server: 183.106.215.208
+    port: 1080
+    udp: true
+  - name: "🇷🇺 俄罗斯 93.100.74.173:8088 [SOCKS5]"
+    type: socks5
+    server: 93.100.74.173
+    port: 8088
+    udp: true
+  - name: "🇷🇺 俄罗斯 37.9.4.101:1088 [SOCKS5]"
+    type: socks5
+    server: 37.9.4.101
+    port: 1088
+    udp: true
+  - name: "🇵🇭 菲律宾 180.191.232.80:3128 [HTTP]"
+    type: http
+    server: 180.191.232.80
+    port: 3128
+    udp: true
+  - name: "🇨🇳 北京 114.246.194.159:8888 [HTTP]"
+    type: http
+    server: 114.246.194.159
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 123.121.122.125:8888 [HTTP]"
+    type: http
+    server: 123.121.122.125
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 111.192.24.231:8888 [HTTP]"
+    type: http
+    server: 111.192.24.231
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 123.121.127.248:8888 [HTTP]"
+    type: http
+    server: 123.121.127.248
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 111.201.97.187:8888 [HTTP]"
+    type: http
+    server: 111.201.97.187
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 123.113.173.23:8888 [HTTP]"
+    type: http
+    server: 123.113.173.23
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 123.113.148.34:8888 [HTTP]"
+    type: http
+    server: 123.113.148.34
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 111.196.28.19:8888 [HTTP]"
+    type: http
+    server: 111.196.28.19
+    port: 8888
+    udp: true
+  - name: "🇨🇴 哥伦比亚 181.143.145.98:8080 [HTTP]"
+    type: http
+    server: 181.143.145.98
+    port: 8080
+    udp: true
+  - name: "🇮🇩 印尼 115.85.88.18:8080 [HTTP]"
+    type: http
+    server: 115.85.88.18
+    port: 8080
+    udp: true
+  - name: "🇨🇳 北京 114.244.223.68:8888 [HTTP]"
+    type: http
+    server: 114.244.223.68
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 123.121.119.167:8888 [HTTP]"
+    type: http
+    server: 123.121.119.167
+    port: 8888
+    udp: true
+  - name: "🇨🇳 浙江 118.31.2.38:8999 [HTTP]"
+    type: http
+    server: 118.31.2.38
+    port: 8999
+    udp: true
+  - name: "🇨🇳 北京 123.113.168.59:8888 [HTTP]"
+    type: http
+    server: 123.113.168.59
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 222.128.174.236:8888 [HTTP]"
+    type: http
+    server: 222.128.174.236
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 114.253.67.30:8888 [HTTP]"
+    type: http
+    server: 114.253.67.30
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 101.251.204.174:8080 [HTTP]"
+    type: http
+    server: 101.251.204.174
+    port: 8080
+    udp: true
+  - name: "🇨🇳 北京 123.112.222.60:8888 [HTTP]"
+    type: http
+    server: 123.112.222.60
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 123.121.116.218:8888 [HTTP]"
+    type: http
+    server: 123.121.116.218
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 123.115.143.194:8888 [HTTP]"
+    type: http
+    server: 123.115.143.194
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 120.136.23.176:3128 [HTTP]"
+    type: http
+    server: 120.136.23.176
+    port: 3128
+    udp: true
+  - name: "🇨🇳 北京 120.136.23.176:8800 [HTTP]"
+    type: http
+    server: 120.136.23.176
+    port: 8800
+    udp: true
+  - name: "🇨🇳 北京 123.121.105.195:8888 [HTTP]"
+    type: http
+    server: 123.121.105.195
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 114.254.50.184:8888 [HTTP]"
+    type: http
+    server: 114.254.50.184
+    port: 8888
+    udp: true
+  - name: "🇮🇩 印尼 113.192.48.82:8080 [HTTP]"
+    type: http
+    server: 113.192.48.82
+    port: 8080
+    udp: true
+  - name: "🇹🇭 泰国 171.5.166.56:3128 [HTTP]"
+    type: http
+    server: 171.5.166.56
+    port: 3128
+    udp: true
+  - name: "🇵🇭 菲律宾 180.191.100.63:5050 [HTTP]"
+    type: http
+    server: 180.191.100.63
+    port: 5050
+    udp: true
+  - name: "🇨🇳 北京 123.121.138.138:8888 [HTTP]"
+    type: http
+    server: 123.121.138.138
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 120.136.23.70:9480 [HTTP]"
+    type: http
+    server: 120.136.23.70
+    port: 9480
+    udp: true
+  - name: "🇨🇳 广东 117.190.42.158:7777 [HTTP]"
+    type: http
+    server: 117.190.42.158
+    port: 7777
+    udp: true
+  - name: "🇨🇳 北京 114.245.50.22:8888 [HTTP]"
+    type: http
+    server: 114.245.50.22
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 111.201.124.154:8888 [HTTP]"
+    type: http
+    server: 111.201.124.154
+    port: 8888
+    udp: true
+  - name: "🇵🇭 菲律宾 112.205.218.84:3128 [HTTP]"
+    type: http
+    server: 112.205.218.84
+    port: 3128
+    udp: true
+  - name: "🇨🇳 北京 114.246.73.158:8888 [HTTP]"
+    type: http
+    server: 114.246.73.158
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 111.192.60.128:8888 [HTTP]"
+    type: http
+    server: 111.192.60.128
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 111.201.103.70:8888 [HTTP]"
+    type: http
+    server: 111.201.103.70
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 114.248.85.85:8888 [HTTP]"
+    type: http
+    server: 114.248.85.85
+    port: 8888
+    udp: true
+  - name: "🇵🇭 菲律宾 112.211.134.23:3128 [HTTP]"
+    type: http
+    server: 112.211.134.23
+    port: 3128
+    udp: true
+  - name: "🇻🇳 越南 116.104.52.59:2073 [HTTP]"
+    type: http
+    server: 116.104.52.59
+    port: 2073
+    udp: true
+  - name: "🇹🇭 泰国 49.231.230.126:3128 [HTTP]"
+    type: http
+    server: 49.231.230.126
+    port: 3128
+    udp: true
+  - name: "🇨🇳 北京 120.136.23.176:80 [HTTP]"
+    type: http
+    server: 120.136.23.176
+    port: 80
+    udp: true
+  - name: "🇨🇳 北京 120.136.23.70:3128 [HTTP]"
+    type: http
+    server: 120.136.23.70
+    port: 3128
+    udp: true
+  - name: "🇵🇭 菲律宾 180.190.222.13:8082 [HTTP]"
+    type: http
+    server: 180.190.222.13
+    port: 8082
+    udp: true
+  - name: "🇨🇳 北京 120.136.23.176:9480 [HTTP]"
+    type: http
+    server: 120.136.23.176
+    port: 9480
+    udp: true
+  - name: "🇨🇳 北京 123.121.113.161:8888 [HTTP]"
+    type: http
+    server: 123.121.113.161
+    port: 8888
+    udp: true
+  - name: "🇻🇳 越南 180.93.35.192:3128 [HTTP]"
+    type: http
+    server: 180.93.35.192
+    port: 3128
+    udp: true
+  - name: "🇨🇳 北京 123.115.236.45:8888 [HTTP]"
+    type: http
+    server: 123.115.236.45
+    port: 8888
+    udp: true
+  - name: "🇵🇭 菲律宾 180.191.230.115:3128 [HTTP]"
+    type: http
+    server: 180.191.230.115
+    port: 3128
+    udp: true
+  - name: "🇻🇳 越南 14.172.88.126:8080 [HTTP]"
+    type: http
+    server: 14.172.88.126
+    port: 8080
+    udp: true
+  - name: "🇨🇳 北京 114.246.200.128:8888 [HTTP]"
+    type: http
+    server: 114.246.200.128
+    port: 8888
+    udp: true
+  - name: "🇨🇳 北京 114.249.211.160:8888 [HTTP]"
+    type: http
+    server: 114.249.211.160
+    port: 8888
+    udp: true
+  - name: "🇻🇳 越南 58.186.53.15:3128 [HTTP]"
+    type: http
+    server: 58.186.53.15
+    port: 3128
+    udp: true
+  - name: "🇨🇳 北京 222.128.169.173:8888 [HTTP]"
+    type: http
+    server: 222.128.169.173
+    port: 8888
+    udp: true
+  - name: "🇮🇩 印尼 36.94.149.149:8090 [HTTP]"
+    type: http
+    server: 36.94.149.149
+    port: 8090
+    udp: true
+  - name: "🇨🇳 北京 114.249.208.204:8888 [HTTP]"
+    type: http
+    server: 114.249.208.204
+    port: 8888
+    udp: true
+  - name: "🇵🇭 菲律宾 180.191.153.87:5050 [HTTP]"
+    type: http
+    server: 180.191.153.87
+    port: 5050
+    udp: true
+  - name: "🇨🇳 北京 114.246.192.106:8888 [HTTP]"
+    type: http
+    server: 114.246.192.106
+    port: 8888
+    udp: true
+  - name: "🇵🇭 菲律宾 112.203.60.86:3128 [HTTP]"
+    type: http
+    server: 112.203.60.86
+    port: 3128
+    udp: true
+  - name: "🇮🇩 印尼 43.173.7.53:3128 [HTTP]"
+    type: http
+    server: 43.173.7.53
+    port: 3128
+    udp: true
+  - name: "🇻🇳 越南 171.253.93.127:2052 [HTTP]"
+    type: http
+    server: 171.253.93.127
+    port: 2052
+    udp: true
+  - name: "🇻🇳 越南 116.104.52.59:2033 [HTTP]"
+    type: http
+    server: 116.104.52.59
+    port: 2033
+    udp: true
+  - name: "🇨🇳 北京 123.113.149.253:8888 [HTTP]"
+    type: http
+    server: 123.113.149.253
+    port: 8888
+    udp: true
+  - name: "🇲🇽 墨西哥 206.135.80.194:999 [HTTP]"
+    type: http
+    server: 206.135.80.194
+    port: 999
+    udp: true
+  - name: "🇺🇸 美国 50.238.106.26:3128 [HTTP]"
+    type: http
+    server: 50.238.106.26
+    port: 3128
+    udp: true
+  - name: "🇻🇳 越南 171.253.91.148:2052 [HTTP]"
+    type: http
+    server: 171.253.91.148
+    port: 2052
+    udp: true
+  - name: "🇮🇩 印尼 103.171.240.95:8090 [HTTP]"
+    type: http
+    server: 103.171.240.95
+    port: 8090
+    udp: true
+  - name: "🇵🇭 菲律宾 124.83.118.108:8082 [HTTP]"
+    type: http
+    server: 124.83.118.108
+    port: 8082
+    udp: true
+  - name: "🇻🇳 越南 171.253.93.127:2061 [HTTP]"
+    type: http
+    server: 171.253.93.127
+    port: 2061
+    udp: true
+  - name: "🇮🇩 印尼 118.136.142.110:8080 [HTTP]"
+    type: http
+    server: 118.136.142.110
+    port: 8080
+    udp: true
+  - name: "🇩🇪 德国 43.157.59.157:3128 [HTTP]"
+    type: http
+    server: 43.157.59.157
+    port: 3128
+    udp: true
+  - name: "🇭🇰 香港 43.161.205.36:80 [HTTP]"
+    type: http
+    server: 43.161.205.36
+    port: 80
+    udp: true
+  - name: "🇭🇰 香港 176.111.37.5:39811 [HTTP]"
+    type: http
+    server: 176.111.37.5
+    port: 39811
+    udp: true
+  - name: "🇵🇭 菲律宾 180.191.141.150:8181 [HTTP]"
+    type: http
+    server: 180.191.141.150
+    port: 8181
+    udp: true
+  - name: "🇭🇰 香港 45.155.226.177:3128 [HTTP]"
+    type: http
+    server: 45.155.226.177
+    port: 3128
+    udp: true
+  - name: "🇨🇭 瑞士 185.191.239.248:3128 [HTTP]"
+    type: http
+    server: 185.191.239.248
+    port: 3128
+    udp: true
+  - name: "🇸🇪 瑞典 31.77.18.217:10000 [HTTP]"
+    type: http
+    server: 31.77.18.217
+    port: 10000
+    udp: true
+  - name: "🇵🇭 菲律宾 122.54.141.104:5050 [HTTP]"
+    type: http
+    server: 122.54.141.104
+    port: 5050
+    udp: true
+  - name: "🇨🇳 北京 120.136.23.70:8800 [HTTP]"
+    type: http
+    server: 120.136.23.70
+    port: 8800
+    udp: true
+  - name: "🇷🇺 俄罗斯 193.124.33.31:2052 [HTTP]"
+    type: http
+    server: 193.124.33.31
+    port: 2052
+    udp: true
+  - name: "🇹🇭 泰国 118.173.233.203:443 [HTTP]"
+    type: http
+    server: 118.173.233.203
+    port: 443
+    udp: true
+  - name: "🇮🇩 印尼 114.9.29.166:8080 [HTTP]"
+    type: http
+    server: 114.9.29.166
+    port: 8080
+    udp: true
+  - name: "🇮🇳 印度 111.92.88.27:3128 [HTTP]"
+    type: http
+    server: 111.92.88.27
+    port: 3128
+    udp: true
+  - name: "🇹🇭 泰国 125.25.167.176:80 [HTTP]"
+    type: http
+    server: 125.25.167.176
+    port: 80
+    udp: true
+  - name: "🇵🇭 菲律宾 112.203.116.237:8082 [HTTP]"
+    type: http
+    server: 112.203.116.237
+    port: 8082
+    udp: true
+  - name: "🇨🇭 瑞士 34.65.99.32:3128 [HTTP]"
+    type: http
+    server: 34.65.99.32
+    port: 3128
+    udp: true
+  - name: "🇮🇩 印尼 175.111.96.157:3128 [HTTP]"
+    type: http
+    server: 175.111.96.157
+    port: 3128
+    udp: true
+  - name: "🇻🇳 越南 113.160.241.196:19132 [HTTP]"
+    type: http
+    server: 113.160.241.196
+    port: 19132
+    udp: true
+  - name: "🇻🇳 越南 14.224.181.172:8080 [HTTP]"
+    type: http
+    server: 14.224.181.172
+    port: 8080
+    udp: true
+  - name: "🇮🇳 印度 20.235.56.94:8080 [HTTP]"
+    type: http
+    server: 20.235.56.94
+    port: 8080
+    udp: true
+  - name: "🇦🇺 澳大利亚 210.8.69.103:808 [HTTP]"
+    type: http
+    server: 210.8.69.103
+    port: 808
+    udp: true
+  - name: "🇺🇸 美国 138.68.60.8:3128 [HTTP]"
+    type: http
+    server: 138.68.60.8
+    port: 3128
+    udp: true
+  - name: "🇬🇧 英国 134.209.29.120:3128 [HTTP]"
+    type: http
+    server: 134.209.29.120
+    port: 3128
+    udp: true
+  - name: "🇨🇭 瑞士 194.182.163.117:3128 [HTTP]"
+    type: http
+    server: 194.182.163.117
+    port: 3128
+    udp: true
+  - name: "🇦🇺 澳大利亚 61.29.96.146:8000 [HTTP]"
+    type: http
+    server: 61.29.96.146
+    port: 8000
+    udp: true
+  - name: "🇻🇳 越南 113.161.59.136:8080 [HTTP]"
+    type: http
+    server: 113.161.59.136
+    port: 8080
+    udp: true
+  - name: "🇹🇭 泰国 101.109.77.187:3128 [HTTP]"
+    type: http
+    server: 101.109.77.187
+    port: 3128
+    udp: true
+  - name: "🇹🇭 泰国 101.51.121.149:80 [HTTP]"
+    type: http
+    server: 101.51.121.149
+    port: 80
+    udp: true
+  - name: "🇮🇩 印尼 118.99.86.124:8080 [HTTP]"
+    type: http
+    server: 118.99.86.124
+    port: 8080
+    udp: true
+  - name: "🇨🇴 哥伦比亚 158.247.125.5:9443 [HTTP]"
+    type: http
+    server: 158.247.125.5
+    port: 9443
+    udp: true
+  - name: "🇻🇳 越南 171.253.91.148:2109 [HTTP]"
+    type: http
+    server: 171.253.91.148
+    port: 2109
+    udp: true
+  - name: "🇮🇩 印尼 103.176.96.179:8090 [HTTP]"
+    type: http
+    server: 103.176.96.179
+    port: 8090
+    udp: true
+  - name: "🌐 海外 41.159.154.43:3128 [HTTP]"
+    type: http
+    server: 41.159.154.43
+    port: 3128
+    udp: true
+  - name: "🇵🇰 巴基斯坦 119.63.130.153:8080 [HTTP]"
+    type: http
+    server: 119.63.130.153
+    port: 8080
+    udp: true
+  - name: "🇯🇵 日本 139.162.78.109:8080 [HTTP]"
+    type: http
+    server: 139.162.78.109
+    port: 8080
+    udp: true
+  - name: "🇹🇭 泰国 182.52.229.165:8080 [HTTP]"
+    type: http
+    server: 182.52.229.165
+    port: 8080
+    udp: true
+  - name: "🇨🇳 北京 111.192.50.126:8888 [HTTP]"
+    type: http
+    server: 111.192.50.126
+    port: 8888
+    udp: true
+  - name: "🇯🇵 日本 172.233.72.239:3128 [HTTP]"
+    type: http
+    server: 172.233.72.239
+    port: 3128
+    udp: true
+  - name: "🇳🇱 荷兰 164.92.150.113:3128 [HTTP]"
+    type: http
+    server: 164.92.150.113
+    port: 3128
+    udp: true
+  - name: "🇺🇸 美国 165.154.162.73:8888 [HTTP]"
+    type: http
+    server: 165.154.162.73
+    port: 8888
+    udp: true
+  - name: "🇨🇦 加拿大 159.203.61.169:3128 [HTTP]"
+    type: http
+    server: 159.203.61.169
+    port: 3128
+    udp: true
+  - name: "🇩🇪 德国 161.35.70.249:80 [HTTP]"
+    type: http
+    server: 161.35.70.249
+    port: 80
+    udp: true
+  - name: "🇧🇩 孟加拉 116.206.61.254:9104 [HTTP]"
+    type: http
+    server: 116.206.61.254
+    port: 9104
+    udp: true
+  - name: "🇸🇦 沙特阿拉伯 130.110.103.245:3128 [HTTP]"
+    type: http
+    server: 130.110.103.245
+    port: 3128
+    udp: true
+  - name: "🇺🇸 美国 209.97.150.167:3128 [HTTP]"
+    type: http
+    server: 209.97.150.167
+    port: 3128
+    udp: true
+  - name: "🇪🇸 西班牙 5.22.217.168:3128 [HTTP]"
+    type: http
+    server: 5.22.217.168
+    port: 3128
+    udp: true
+  - name: "🇫🇮 芬兰 65.109.184.151:8443 [HTTP]"
+    type: http
+    server: 65.109.184.151
+    port: 8443
+    udp: true
+  - name: "🇺🇸 美国 34.43.46.91:443 [HTTP]"
+    type: http
+    server: 34.43.46.91
+    port: 443
+    udp: true
+  - name: "🇺🇸 美国 34.43.46.91:80 [HTTP]"
+    type: http
+    server: 34.43.46.91
+    port: 80
+    udp: true
+  - name: "🇺🇸 美国 216.125.18.67:3128 [HTTP]"
+    type: http
+    server: 216.125.18.67
+    port: 3128
+    udp: true
+  - name: "🇵🇰 巴基斯坦 111.119.162.248:10933 [HTTP]"
+    type: http
+    server: 111.119.162.248
+    port: 10933
+    udp: true
+  - name: "🇬🇧 英国 34.105.252.3:3128 [HTTP]"
+    type: http
+    server: 34.105.252.3
+    port: 3128
+    udp: true
+  - name: "🇫🇷 法国 51.68.102.5:3128 [HTTP]"
+    type: http
+    server: 51.68.102.5
+    port: 3128
+    udp: true
+  - name: "🇯🇵 日本 154.92.133.66:8080 [HTTP]"
+    type: http
+    server: 154.92.133.66
+    port: 8080
+    udp: true
+  - name: "🇸🇬 新加坡 4.144.146.21:80 [HTTP]"
+    type: http
+    server: 4.144.146.21
+    port: 80
+    udp: true
+  - name: "🇵🇰 巴基斯坦 111.119.162.248:10958 [HTTP]"
+    type: http
+    server: 111.119.162.248
+    port: 10958
+    udp: true
+  - name: "🇵🇰 巴基斯坦 111.119.162.248:10924 [HTTP]"
+    type: http
+    server: 111.119.162.248
+    port: 10924
+    udp: true
+  - name: "🇵🇰 巴基斯坦 111.119.162.248:10960 [HTTP]"
+    type: http
+    server: 111.119.162.248
+    port: 10960
+    udp: true
+  - name: "🇩🇪 德国 46.232.249.209:40001 [HTTP]"
+    type: http
+    server: 46.232.249.209
+    port: 40001
+    udp: true
+  - name: "🇵🇰 巴基斯坦 111.119.162.248:10927 [HTTP]"
+    type: http
+    server: 111.119.162.248
+    port: 10927
+    udp: true
+  - name: "🇷🇺 俄罗斯 84.22.132.84:2080 [HTTP]"
+    type: http
+    server: 84.22.132.84
+    port: 2080
+    udp: true
+  - name: "🇨🇲 喀麦隆 102.244.78.61:8081 [HTTP]"
+    type: http
+    server: 102.244.78.61
+    port: 8081
+    udp: true
+  - name: "🇨🇲 喀麦隆 102.244.78.61:8086 [HTTP]"
+    type: http
+    server: 102.244.78.61
+    port: 8086
     udp: true
 
 proxy-groups:
@@ -891,10 +986,8 @@ proxy-groups:
       - ⚡ 自动优选(国内)
       - 🇨🇳 全部国内
       - 🗼 北京节点
-      - 🌴 广东节点
       - 🌊 浙江节点
-      - 🌴 广西节点
-      - 🏛️ 江苏节点
+      - 🌴 广东节点
       - 🌍 海外节点
       - DIRECT
 
@@ -904,317 +997,308 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - 🇨🇳 北京 123.119.192.210:8888 [HTTP]
-      - 🇨🇳 北京 123.121.101.85:8888 [HTTP]
-      - 🇨🇳 北京 114.246.207.179:8888 [HTTP]
-      - 🇨🇳 北京 123.121.127.248:8888 [HTTP]
-      - 🇨🇳 北京 120.136.23.176:8800 [HTTP]
-      - 🇨🇳 北京 111.201.126.240:8888 [HTTP]
-      - 🇨🇳 北京 111.201.122.100:8888 [HTTP]
-      - 🇨🇳 北京 111.201.121.188:8888 [HTTP]
-      - 🇨🇳 北京 123.115.236.45:8888 [HTTP]
-      - 🇨🇳 北京 123.121.116.218:8888 [HTTP]
-      - 🇨🇳 北京 111.201.123.3:8888 [HTTP]
-      - 🇨🇳 北京 114.244.212.147:8888 [HTTP]
-      - 🇨🇳 北京 111.192.61.33:8888 [HTTP]
-      - 🇨🇳 北京 123.112.222.60:8888 [HTTP]
-      - 🇨🇳 北京 123.115.209.37:8888 [HTTP]
-      - 🇨🇳 北京 111.201.123.20:8888 [HTTP]
-      - 🇨🇳 北京 123.115.230.109:8888 [HTTP]
-      - 🇨🇳 北京 123.121.131.39:8888 [HTTP]
-      - 🇨🇳 北京 111.192.17.85:8888 [HTTP]
-      - 🇨🇳 北京 111.201.126.122:8888 [HTTP]
-      - 🇨🇳 广东 117.190.42.158:7777 [HTTP]
-      - 🇨🇳 北京 123.121.134.152:8888 [HTTP]
-      - 🇨🇳 北京 111.192.28.24:8888 [HTTP]
-      - 🇨🇳 浙江 118.31.2.38:8999 [HTTP]
-      - 🇨🇳 北京 123.121.138.138:8888 [HTTP]
-      - 🇨🇳 北京 123.121.122.203:8888 [HTTP]
-      - 🇨🇳 北京 114.253.67.30:8888 [HTTP]
-      - 🇨🇳 北京 114.254.50.184:8888 [HTTP]
-      - 🇨🇳 北京 111.201.124.143:8888 [HTTP]
-      - 🇨🇳 北京 111.192.47.218:8888 [HTTP]
-      - 🇨🇳 北京 114.248.85.85:8888 [HTTP]
-      - 🇨🇳 北京 111.201.125.230:8888 [HTTP]
-      - 🇨🇳 北京 123.112.221.171:8888 [HTTP]
-      - 🇨🇳 北京 120.136.23.176:9480 [HTTP]
-      - 🇨🇳 北京 123.121.123.216:8888 [HTTP]
-      - 🇨🇳 北京 123.113.145.88:8888 [HTTP]
-      - 🇨🇳 北京 120.136.23.176:80 [HTTP]
-      - 🇨🇳 北京 123.113.152.176:8888 [HTTP]
-      - 🇨🇳 北京 111.201.120.78:8888 [HTTP]
-      - 🇨🇳 北京 101.251.204.174:8080 [HTTP]
-      - 🇨🇳 广西 219.148.171.178:9445 [HTTP]
-      - 🇨🇳 北京 123.57.213.24:3539 [HTTP]
-      - 🇨🇳 北京 111.192.59.105:8888 [HTTP]
-      - 🇨🇳 北京 123.113.149.18:8888 [HTTP]
-      - 🇨🇳 北京 111.201.125.248:8888 [HTTP]
-      - 🇨🇳 北京 123.115.143.194:8888 [HTTP]
-      - 🇨🇳 北京 114.246.198.238:8888 [HTTP]
-      - 🇨🇳 北京 123.112.220.78:8888 [HTTP]
-      - 🇨🇳 北京 111.192.57.58:8888 [HTTP]
-      - 🇨🇳 北京 116.147.56.246:7890 [SOCKS5]
-      - 🇨🇳 广东 59.37.168.32:2000 [SOCKS5]
-      - 🇨🇳 广东 221.176.85.225:1080 [SOCKS5]
-      - 🇨🇳 广东 221.176.85.229:1080 [SOCKS5]
       - 🇨🇳 北京 39.106.165.196:1080 [SOCKS5]
-      - 🇨🇳 江苏 222.184.87.123:8989 [SOCKS5]
+      - 🇨🇳 北京 114.246.194.159:8888 [HTTP]
+      - 🇨🇳 北京 123.121.122.125:8888 [HTTP]
+      - 🇨🇳 北京 111.192.24.231:8888 [HTTP]
+      - 🇨🇳 北京 123.121.127.248:8888 [HTTP]
+      - 🇨🇳 北京 111.201.97.187:8888 [HTTP]
+      - 🇨🇳 北京 123.113.173.23:8888 [HTTP]
+      - 🇨🇳 北京 123.113.148.34:8888 [HTTP]
+      - 🇨🇳 北京 111.196.28.19:8888 [HTTP]
+      - 🇨🇳 北京 114.244.223.68:8888 [HTTP]
+      - 🇨🇳 北京 123.121.119.167:8888 [HTTP]
+      - 🇨🇳 浙江 118.31.2.38:8999 [HTTP]
+      - 🇨🇳 北京 123.113.168.59:8888 [HTTP]
+      - 🇨🇳 北京 222.128.174.236:8888 [HTTP]
+      - 🇨🇳 北京 114.253.67.30:8888 [HTTP]
+      - 🇨🇳 北京 101.251.204.174:8080 [HTTP]
+      - 🇨🇳 北京 123.112.222.60:8888 [HTTP]
+      - 🇨🇳 北京 123.121.116.218:8888 [HTTP]
+      - 🇨🇳 北京 123.115.143.194:8888 [HTTP]
+      - 🇨🇳 北京 120.136.23.176:3128 [HTTP]
+      - 🇨🇳 北京 120.136.23.176:8800 [HTTP]
+      - 🇨🇳 北京 123.121.105.195:8888 [HTTP]
+      - 🇨🇳 北京 114.254.50.184:8888 [HTTP]
+      - 🇨🇳 北京 123.121.138.138:8888 [HTTP]
+      - 🇨🇳 北京 120.136.23.70:9480 [HTTP]
+      - 🇨🇳 广东 117.190.42.158:7777 [HTTP]
+      - 🇨🇳 北京 114.245.50.22:8888 [HTTP]
+      - 🇨🇳 北京 111.201.124.154:8888 [HTTP]
+      - 🇨🇳 北京 114.246.73.158:8888 [HTTP]
+      - 🇨🇳 北京 111.192.60.128:8888 [HTTP]
+      - 🇨🇳 北京 111.201.103.70:8888 [HTTP]
+      - 🇨🇳 北京 114.248.85.85:8888 [HTTP]
+      - 🇨🇳 北京 120.136.23.176:80 [HTTP]
+      - 🇨🇳 北京 120.136.23.70:3128 [HTTP]
+      - 🇨🇳 北京 120.136.23.176:9480 [HTTP]
+      - 🇨🇳 北京 123.121.113.161:8888 [HTTP]
+      - 🇨🇳 北京 123.115.236.45:8888 [HTTP]
+      - 🇨🇳 北京 114.246.200.128:8888 [HTTP]
+      - 🇨🇳 北京 114.249.211.160:8888 [HTTP]
+      - 🇨🇳 北京 222.128.169.173:8888 [HTTP]
+      - 🇨🇳 北京 114.249.208.204:8888 [HTTP]
+      - 🇨🇳 北京 114.246.192.106:8888 [HTTP]
+      - 🇨🇳 北京 123.113.149.253:8888 [HTTP]
+      - 🇨🇳 北京 120.136.23.70:8800 [HTTP]
+      - 🇨🇳 北京 111.192.50.126:8888 [HTTP]
 
   - name: 🇨🇳 全部国内
     type: select
     proxies:
-      - 🇨🇳 北京 123.119.192.210:8888 [HTTP]
-      - 🇨🇳 北京 123.121.101.85:8888 [HTTP]
-      - 🇨🇳 北京 114.246.207.179:8888 [HTTP]
-      - 🇨🇳 北京 123.121.127.248:8888 [HTTP]
-      - 🇨🇳 北京 120.136.23.176:8800 [HTTP]
-      - 🇨🇳 北京 111.201.126.240:8888 [HTTP]
-      - 🇨🇳 北京 111.201.122.100:8888 [HTTP]
-      - 🇨🇳 北京 111.201.121.188:8888 [HTTP]
-      - 🇨🇳 北京 123.115.236.45:8888 [HTTP]
-      - 🇨🇳 北京 123.121.116.218:8888 [HTTP]
-      - 🇨🇳 北京 111.201.123.3:8888 [HTTP]
-      - 🇨🇳 北京 114.244.212.147:8888 [HTTP]
-      - 🇨🇳 北京 111.192.61.33:8888 [HTTP]
-      - 🇨🇳 北京 123.112.222.60:8888 [HTTP]
-      - 🇨🇳 北京 123.115.209.37:8888 [HTTP]
-      - 🇨🇳 北京 111.201.123.20:8888 [HTTP]
-      - 🇨🇳 北京 123.115.230.109:8888 [HTTP]
-      - 🇨🇳 北京 123.121.131.39:8888 [HTTP]
-      - 🇨🇳 北京 111.192.17.85:8888 [HTTP]
-      - 🇨🇳 北京 111.201.126.122:8888 [HTTP]
-      - 🇨🇳 广东 117.190.42.158:7777 [HTTP]
-      - 🇨🇳 北京 123.121.134.152:8888 [HTTP]
-      - 🇨🇳 北京 111.192.28.24:8888 [HTTP]
-      - 🇨🇳 浙江 118.31.2.38:8999 [HTTP]
-      - 🇨🇳 北京 123.121.138.138:8888 [HTTP]
-      - 🇨🇳 北京 123.121.122.203:8888 [HTTP]
-      - 🇨🇳 北京 114.253.67.30:8888 [HTTP]
-      - 🇨🇳 北京 114.254.50.184:8888 [HTTP]
-      - 🇨🇳 北京 111.201.124.143:8888 [HTTP]
-      - 🇨🇳 北京 111.192.47.218:8888 [HTTP]
-      - 🇨🇳 北京 114.248.85.85:8888 [HTTP]
-      - 🇨🇳 北京 111.201.125.230:8888 [HTTP]
-      - 🇨🇳 北京 123.112.221.171:8888 [HTTP]
-      - 🇨🇳 北京 120.136.23.176:9480 [HTTP]
-      - 🇨🇳 北京 123.121.123.216:8888 [HTTP]
-      - 🇨🇳 北京 123.113.145.88:8888 [HTTP]
-      - 🇨🇳 北京 120.136.23.176:80 [HTTP]
-      - 🇨🇳 北京 123.113.152.176:8888 [HTTP]
-      - 🇨🇳 北京 111.201.120.78:8888 [HTTP]
-      - 🇨🇳 北京 101.251.204.174:8080 [HTTP]
-      - 🇨🇳 广西 219.148.171.178:9445 [HTTP]
-      - 🇨🇳 北京 123.57.213.24:3539 [HTTP]
-      - 🇨🇳 北京 111.192.59.105:8888 [HTTP]
-      - 🇨🇳 北京 123.113.149.18:8888 [HTTP]
-      - 🇨🇳 北京 111.201.125.248:8888 [HTTP]
-      - 🇨🇳 北京 123.115.143.194:8888 [HTTP]
-      - 🇨🇳 北京 114.246.198.238:8888 [HTTP]
-      - 🇨🇳 北京 123.112.220.78:8888 [HTTP]
-      - 🇨🇳 北京 111.192.57.58:8888 [HTTP]
-      - 🇨🇳 北京 116.147.56.246:7890 [SOCKS5]
-      - 🇨🇳 广东 59.37.168.32:2000 [SOCKS5]
-      - 🇨🇳 广东 221.176.85.225:1080 [SOCKS5]
-      - 🇨🇳 广东 221.176.85.229:1080 [SOCKS5]
       - 🇨🇳 北京 39.106.165.196:1080 [SOCKS5]
-      - 🇨🇳 江苏 222.184.87.123:8989 [SOCKS5]
+      - 🇨🇳 北京 114.246.194.159:8888 [HTTP]
+      - 🇨🇳 北京 123.121.122.125:8888 [HTTP]
+      - 🇨🇳 北京 111.192.24.231:8888 [HTTP]
+      - 🇨🇳 北京 123.121.127.248:8888 [HTTP]
+      - 🇨🇳 北京 111.201.97.187:8888 [HTTP]
+      - 🇨🇳 北京 123.113.173.23:8888 [HTTP]
+      - 🇨🇳 北京 123.113.148.34:8888 [HTTP]
+      - 🇨🇳 北京 111.196.28.19:8888 [HTTP]
+      - 🇨🇳 北京 114.244.223.68:8888 [HTTP]
+      - 🇨🇳 北京 123.121.119.167:8888 [HTTP]
+      - 🇨🇳 浙江 118.31.2.38:8999 [HTTP]
+      - 🇨🇳 北京 123.113.168.59:8888 [HTTP]
+      - 🇨🇳 北京 222.128.174.236:8888 [HTTP]
+      - 🇨🇳 北京 114.253.67.30:8888 [HTTP]
+      - 🇨🇳 北京 101.251.204.174:8080 [HTTP]
+      - 🇨🇳 北京 123.112.222.60:8888 [HTTP]
+      - 🇨🇳 北京 123.121.116.218:8888 [HTTP]
+      - 🇨🇳 北京 123.115.143.194:8888 [HTTP]
+      - 🇨🇳 北京 120.136.23.176:3128 [HTTP]
+      - 🇨🇳 北京 120.136.23.176:8800 [HTTP]
+      - 🇨🇳 北京 123.121.105.195:8888 [HTTP]
+      - 🇨🇳 北京 114.254.50.184:8888 [HTTP]
+      - 🇨🇳 北京 123.121.138.138:8888 [HTTP]
+      - 🇨🇳 北京 120.136.23.70:9480 [HTTP]
+      - 🇨🇳 广东 117.190.42.158:7777 [HTTP]
+      - 🇨🇳 北京 114.245.50.22:8888 [HTTP]
+      - 🇨🇳 北京 111.201.124.154:8888 [HTTP]
+      - 🇨🇳 北京 114.246.73.158:8888 [HTTP]
+      - 🇨🇳 北京 111.192.60.128:8888 [HTTP]
+      - 🇨🇳 北京 111.201.103.70:8888 [HTTP]
+      - 🇨🇳 北京 114.248.85.85:8888 [HTTP]
+      - 🇨🇳 北京 120.136.23.176:80 [HTTP]
+      - 🇨🇳 北京 120.136.23.70:3128 [HTTP]
+      - 🇨🇳 北京 120.136.23.176:9480 [HTTP]
+      - 🇨🇳 北京 123.121.113.161:8888 [HTTP]
+      - 🇨🇳 北京 123.115.236.45:8888 [HTTP]
+      - 🇨🇳 北京 114.246.200.128:8888 [HTTP]
+      - 🇨🇳 北京 114.249.211.160:8888 [HTTP]
+      - 🇨🇳 北京 222.128.169.173:8888 [HTTP]
+      - 🇨🇳 北京 114.249.208.204:8888 [HTTP]
+      - 🇨🇳 北京 114.246.192.106:8888 [HTTP]
+      - 🇨🇳 北京 123.113.149.253:8888 [HTTP]
+      - 🇨🇳 北京 120.136.23.70:8800 [HTTP]
+      - 🇨🇳 北京 111.192.50.126:8888 [HTTP]
 
   - name: 🗼 北京节点
     type: select
     proxies:
-      - 🇨🇳 北京 123.119.192.210:8888 [HTTP]
-      - 🇨🇳 北京 123.121.101.85:8888 [HTTP]
-      - 🇨🇳 北京 114.246.207.179:8888 [HTTP]
-      - 🇨🇳 北京 123.121.127.248:8888 [HTTP]
-      - 🇨🇳 北京 120.136.23.176:8800 [HTTP]
-      - 🇨🇳 北京 111.201.126.240:8888 [HTTP]
-      - 🇨🇳 北京 111.201.122.100:8888 [HTTP]
-      - 🇨🇳 北京 111.201.121.188:8888 [HTTP]
-      - 🇨🇳 北京 123.115.236.45:8888 [HTTP]
-      - 🇨🇳 北京 123.121.116.218:8888 [HTTP]
-      - 🇨🇳 北京 111.201.123.3:8888 [HTTP]
-      - 🇨🇳 北京 114.244.212.147:8888 [HTTP]
-      - 🇨🇳 北京 111.192.61.33:8888 [HTTP]
-      - 🇨🇳 北京 123.112.222.60:8888 [HTTP]
-      - 🇨🇳 北京 123.115.209.37:8888 [HTTP]
-      - 🇨🇳 北京 111.201.123.20:8888 [HTTP]
-      - 🇨🇳 北京 123.115.230.109:8888 [HTTP]
-      - 🇨🇳 北京 123.121.131.39:8888 [HTTP]
-      - 🇨🇳 北京 111.192.17.85:8888 [HTTP]
-      - 🇨🇳 北京 111.201.126.122:8888 [HTTP]
-      - 🇨🇳 北京 123.121.134.152:8888 [HTTP]
-      - 🇨🇳 北京 111.192.28.24:8888 [HTTP]
-      - 🇨🇳 北京 123.121.138.138:8888 [HTTP]
-      - 🇨🇳 北京 123.121.122.203:8888 [HTTP]
-      - 🇨🇳 北京 114.253.67.30:8888 [HTTP]
-      - 🇨🇳 北京 114.254.50.184:8888 [HTTP]
-      - 🇨🇳 北京 111.201.124.143:8888 [HTTP]
-      - 🇨🇳 北京 111.192.47.218:8888 [HTTP]
-      - 🇨🇳 北京 114.248.85.85:8888 [HTTP]
-      - 🇨🇳 北京 111.201.125.230:8888 [HTTP]
-      - 🇨🇳 北京 123.112.221.171:8888 [HTTP]
-      - 🇨🇳 北京 120.136.23.176:9480 [HTTP]
-      - 🇨🇳 北京 123.121.123.216:8888 [HTTP]
-      - 🇨🇳 北京 123.113.145.88:8888 [HTTP]
-      - 🇨🇳 北京 120.136.23.176:80 [HTTP]
-      - 🇨🇳 北京 123.113.152.176:8888 [HTTP]
-      - 🇨🇳 北京 111.201.120.78:8888 [HTTP]
-      - 🇨🇳 北京 101.251.204.174:8080 [HTTP]
-      - 🇨🇳 北京 123.57.213.24:3539 [HTTP]
-      - 🇨🇳 北京 111.192.59.105:8888 [HTTP]
-      - 🇨🇳 北京 123.113.149.18:8888 [HTTP]
-      - 🇨🇳 北京 111.201.125.248:8888 [HTTP]
-      - 🇨🇳 北京 123.115.143.194:8888 [HTTP]
-      - 🇨🇳 北京 114.246.198.238:8888 [HTTP]
-      - 🇨🇳 北京 123.112.220.78:8888 [HTTP]
-      - 🇨🇳 北京 111.192.57.58:8888 [HTTP]
-      - 🇨🇳 北京 116.147.56.246:7890 [SOCKS5]
       - 🇨🇳 北京 39.106.165.196:1080 [SOCKS5]
-
-  - name: 🌴 广东节点
-    type: select
-    proxies:
-      - 🇨🇳 广东 117.190.42.158:7777 [HTTP]
-      - 🇨🇳 广东 59.37.168.32:2000 [SOCKS5]
-      - 🇨🇳 广东 221.176.85.225:1080 [SOCKS5]
-      - 🇨🇳 广东 221.176.85.229:1080 [SOCKS5]
+      - 🇨🇳 北京 114.246.194.159:8888 [HTTP]
+      - 🇨🇳 北京 123.121.122.125:8888 [HTTP]
+      - 🇨🇳 北京 111.192.24.231:8888 [HTTP]
+      - 🇨🇳 北京 123.121.127.248:8888 [HTTP]
+      - 🇨🇳 北京 111.201.97.187:8888 [HTTP]
+      - 🇨🇳 北京 123.113.173.23:8888 [HTTP]
+      - 🇨🇳 北京 123.113.148.34:8888 [HTTP]
+      - 🇨🇳 北京 111.196.28.19:8888 [HTTP]
+      - 🇨🇳 北京 114.244.223.68:8888 [HTTP]
+      - 🇨🇳 北京 123.121.119.167:8888 [HTTP]
+      - 🇨🇳 北京 123.113.168.59:8888 [HTTP]
+      - 🇨🇳 北京 222.128.174.236:8888 [HTTP]
+      - 🇨🇳 北京 114.253.67.30:8888 [HTTP]
+      - 🇨🇳 北京 101.251.204.174:8080 [HTTP]
+      - 🇨🇳 北京 123.112.222.60:8888 [HTTP]
+      - 🇨🇳 北京 123.121.116.218:8888 [HTTP]
+      - 🇨🇳 北京 123.115.143.194:8888 [HTTP]
+      - 🇨🇳 北京 120.136.23.176:3128 [HTTP]
+      - 🇨🇳 北京 120.136.23.176:8800 [HTTP]
+      - 🇨🇳 北京 123.121.105.195:8888 [HTTP]
+      - 🇨🇳 北京 114.254.50.184:8888 [HTTP]
+      - 🇨🇳 北京 123.121.138.138:8888 [HTTP]
+      - 🇨🇳 北京 120.136.23.70:9480 [HTTP]
+      - 🇨🇳 北京 114.245.50.22:8888 [HTTP]
+      - 🇨🇳 北京 111.201.124.154:8888 [HTTP]
+      - 🇨🇳 北京 114.246.73.158:8888 [HTTP]
+      - 🇨🇳 北京 111.192.60.128:8888 [HTTP]
+      - 🇨🇳 北京 111.201.103.70:8888 [HTTP]
+      - 🇨🇳 北京 114.248.85.85:8888 [HTTP]
+      - 🇨🇳 北京 120.136.23.176:80 [HTTP]
+      - 🇨🇳 北京 120.136.23.70:3128 [HTTP]
+      - 🇨🇳 北京 120.136.23.176:9480 [HTTP]
+      - 🇨🇳 北京 123.121.113.161:8888 [HTTP]
+      - 🇨🇳 北京 123.115.236.45:8888 [HTTP]
+      - 🇨🇳 北京 114.246.200.128:8888 [HTTP]
+      - 🇨🇳 北京 114.249.211.160:8888 [HTTP]
+      - 🇨🇳 北京 222.128.169.173:8888 [HTTP]
+      - 🇨🇳 北京 114.249.208.204:8888 [HTTP]
+      - 🇨🇳 北京 114.246.192.106:8888 [HTTP]
+      - 🇨🇳 北京 123.113.149.253:8888 [HTTP]
+      - 🇨🇳 北京 120.136.23.70:8800 [HTTP]
+      - 🇨🇳 北京 111.192.50.126:8888 [HTTP]
 
   - name: 🌊 浙江节点
     type: select
     proxies:
       - 🇨🇳 浙江 118.31.2.38:8999 [HTTP]
 
-  - name: 🌴 广西节点
+  - name: 🌴 广东节点
     type: select
     proxies:
-      - 🇨🇳 广西 219.148.171.178:9445 [HTTP]
-
-  - name: 🏛️ 江苏节点
-    type: select
-    proxies:
-      - 🇨🇳 江苏 222.184.87.123:8989 [SOCKS5]
+      - 🇨🇳 广东 117.190.42.158:7777 [HTTP]
 
   - name: 🌍 海外节点
     type: select
     proxies:
-      - 🇺🇸 美国 209.97.150.167:3128 [HTTP]
-      - 🇺🇸 美国 198.199.86.11:3128 [HTTP]
-      - 🇨🇦 加拿大 159.203.61.169:3128 [HTTP]
-      - 🇹🇼 台湾 114.34.145.135:8080 [HTTP]
-      - 🇺🇸 美国 50.238.106.26:3128 [HTTP]
-      - 🇯🇵 日本 158.101.152.7:7890 [HTTP]
-      - 🇺🇸 美国 138.68.60.8:3128 [HTTP]
-      - 🇺🇸 美国 20.98.234.24:8080 [HTTP]
-      - 🇬🇧 英国 134.209.29.120:3128 [HTTP]
-      - 🇭🇰 香港 176.111.37.5:39811 [HTTP]
-      - 🇭🇰 香港 45.155.226.177:3128 [HTTP]
-      - 🇨🇿 捷克 185.100.197.58:8080 [HTTP]
-      - 🇫🇷 法国 91.134.141.4:3128 [HTTP]
-      - 🇩🇪 德国 51.224.131.122:7048 [HTTP]
-      - 🇷🇺 俄罗斯 193.124.33.31:2052 [HTTP]
-      - 🇸🇬 新加坡 68.183.226.190:9090 [HTTP]
-      - 🇭🇰 香港 43.161.205.36:80 [HTTP]
-      - 🇻🇳 越南 171.253.93.127:2087 [HTTP]
-      - 🇻🇳 越南 103.28.37.131:3128 [HTTP]
-      - 🇭🇰 香港 43.155.62.157:443 [HTTP]
-      - 🇮🇳 印度 139.59.1.14:8080 [HTTP]
-      - 🇸🇬 新加坡 128.199.202.122:8080 [HTTP]
-      - 🇩🇪 德国 103.237.102.191:11111 [HTTP]
-      - 🇮🇳 印度 20.235.56.94:8080 [HTTP]
-      - 🇮🇩 印尼 103.130.61.61:8081 [HTTP]
-      - 🇫🇮 芬兰 185.247.141.86:3128 [HTTP]
-      - 🇩🇪 德国 161.35.70.249:80 [HTTP]
-      - 🇦🇺 澳大利亚 210.8.69.103:808 [HTTP]
-      - 🇮🇩 印尼 182.253.73.13:443 [HTTP]
-      - 🇸🇦 沙特阿拉伯 130.110.103.245:3128 [HTTP]
-      - 🇦🇷 阿根廷 187.102.219.64:999 [HTTP]
-      - 🇵🇰 巴基斯坦 110.38.233.122:8080 [HTTP]
-      - 🇨🇭 瑞士 185.191.239.248:3128 [HTTP]
-      - 🇯🇵 日本 139.162.78.109:3128 [HTTP]
-      - 🇹🇭 泰国 180.180.156.68:80 [HTTP]
-      - 🇵🇭 菲律宾 180.191.143.33:8081 [HTTP]
-      - 🇵🇰 巴基斯坦 119.73.109.210:8080 [HTTP]
-      - 🇻🇳 越南 103.81.86.170:8888 [HTTP]
-      - 🇹🇭 泰国 182.53.202.228:80 [HTTP]
-      - 🌐 海外 190.12.150.244:999 [HTTP]
-      - 🇺🇸 美国 216.125.18.67:3128 [HTTP]
-      - 🇫🇷 法国 51.68.102.5:3128 [HTTP]
-      - 🇸🇬 新加坡 4.144.146.21:80 [HTTP]
-      - 🇨🇲 喀麦隆 102.244.78.61:8084 [HTTP]
-      - 🌐 海外 154.59.56.73:999 [HTTP]
-      - 🇺🇸 美国 34.43.46.91:443 [HTTP]
-      - 🇻🇳 越南 42.112.14.230:2030 [HTTP]
-      - 🇸🇬 新加坡 8.219.97.248:80 [HTTP]
-      - 🇦🇷 阿根廷 190.123.83.137:999 [HTTP]
-      - 🇩🇪 德国 104.105.4.195:10001 [HTTP]
-      - 🇩🇪 德国 104.111.32.26:10002 [HTTP]
-      - 🇩🇪 德国 104.111.32.26:10001 [HTTP]
+      - 🇯🇵 日本 139.162.78.109:1080 [SOCKS5]
+      - 🇩🇪 德国 161.35.70.249:1080 [SOCKS5]
       - 🇺🇸 美国 138.68.60.8:1080 [SOCKS5]
+      - 🇫🇮 芬兰 151.243.208.159:1080 [SOCKS5]
+      - 🇺🇸 美国 209.50.255.91:1080 [SOCKS5]
+      - 🇺🇸 美国 107.174.30.93:1080 [SOCKS5]
+      - 🇺🇸 美国 69.55.49.177:38182 [SOCKS5]
+      - 🇱🇻 拉脱维亚 45.158.169.36:8443 [SOCKS5]
+      - 🇫🇮 芬兰 65.109.184.151:8443 [SOCKS5]
+      - 🇧🇬 保加利亚 194.182.178.90:1080 [SOCKS5]
+      - 🇻🇳 越南 171.253.91.148:1054 [SOCKS5]
+      - 🇸🇪 瑞典 31.77.18.217:10000 [SOCKS5]
+      - 🇵🇰 巴基斯坦 58.27.213.133:1080 [SOCKS5]
+      - 🇮🇩 印尼 110.76.144.112:1080 [SOCKS5]
+      - 🇰🇷 韩国 59.11.209.162:1080 [SOCKS5]
+      - 🇫🇮 芬兰 185.247.141.86:1080 [SOCKS5]
+      - 🇳🇱 荷兰 5.255.103.55:1080 [SOCKS5]
+      - 🇻🇳 越南 113.160.188.21:1080 [SOCKS5]
+      - 🇬🇧 英国 81.168.119.85:443 [SOCKS5]
+      - 🇯🇵 日本 43.133.21.24:3001 [SOCKS5]
+      - 🇺🇸 美国 198.199.86.11:1080 [SOCKS5]
+      - 🇧🇩 孟加拉 27.131.14.9:1088 [SOCKS5]
       - 🇺🇸 美国 209.97.150.167:1080 [SOCKS5]
       - 🇨🇦 加拿大 159.203.61.169:1080 [SOCKS5]
-      - 🇺🇸 美国 104.238.100.115:45314 [SOCKS5]
-      - 🇮🇩 印尼 110.76.144.112:1080 [SOCKS5]
-      - 🇺🇸 美国 198.199.86.11:1080 [SOCKS5]
-      - 🇩🇪 德国 116.202.32.250:1085 [SOCKS5]
-      - 🇩🇪 德国 49.12.188.170:3001 [SOCKS5]
-      - 🇷🇺 俄罗斯 95.83.154.186:1080 [SOCKS5]
-      - 🇧🇩 孟加拉 27.131.14.9:1088 [SOCKS5]
-      - 🇸🇬 新加坡 128.199.202.122:1080 [SOCKS5]
-      - 🇺🇸 美国 69.55.49.177:38182 [SOCKS5]
-      - 🇬🇧 英国 134.209.29.120:1080 [SOCKS5]
-      - 🇯🇵 日本 139.162.78.109:1080 [SOCKS5]
-      - 🇺🇸 美国 107.174.30.94:1080 [SOCKS5]
-      - 🇺🇸 美国 107.174.30.93:1080 [SOCKS5]
-      - 🇺🇸 美国 20.83.154.79:7070 [SOCKS5]
-      - 🇮🇳 印度 139.59.1.14:1080 [SOCKS5]
-      - 🇯🇵 日本 43.167.209.118:2290 [SOCKS5]
-      - 🇰🇷 韩国 59.11.209.162:1080 [SOCKS5]
-      - 🇩🇪 德国 116.202.32.250:1084 [SOCKS5]
-      - 🇩🇪 德国 161.35.70.249:1080 [SOCKS5]
-      - 🇷🇺 俄罗斯 95.83.152.62:1080 [SOCKS5]
-      - 🇱🇻 拉脱维亚 195.135.255.98:1080 [SOCKS5]
-      - 🇧🇩 孟加拉 119.148.20.109:22122 [SOCKS5]
-      - 🇮🇩 印尼 36.92.193.99:1080 [SOCKS5]
-      - 🇵🇰 巴基斯坦 119.73.109.210:1080 [SOCKS5]
-      - 🇰🇷 韩国 182.231.145.236:1080 [SOCKS5]
-      - 🇨🇭 瑞士 91.92.155.207:1080 [SOCKS5]
-      - 🇯🇵 日本 101.36.104.239:10808 [SOCKS5]
-      - 🇷🇺 俄罗斯 84.253.122.42:1080 [SOCKS5]
-      - 🇺🇸 美国 72.131.213.139:1080 [SOCKS5]
-      - 🇻🇳 越南 180.93.102.159:40008 [SOCKS5]
-      - 🇺🇸 美国 8.40.19.133:1080 [SOCKS5]
-      - 🇷🇺 俄罗斯 91.151.195.138:1080 [SOCKS5]
-      - 🇳🇱 荷兰 5.255.103.55:1080 [SOCKS5]
-      - 🌐 海外 130.255.94.32:5080 [SOCKS5]
-      - 🇰🇭 柬埔寨 124.248.191.83:1080 [SOCKS5]
-      - 🇲🇽 墨西哥 179.238.66.70:1080 [SOCKS5]
-      - 🇺🇦 乌克兰 46.174.121.3:8090 [SOCKS5]
-      - 🇯🇵 日本 103.13.19.219:10808 [SOCKS5]
-      - 🇮🇳 印度 103.176.187.228:9090 [SOCKS5]
-      - 🇷🇺 俄罗斯 134.19.149.8:1080 [SOCKS5]
-      - 🇧🇷 巴西 177.69.198.219:1080 [SOCKS5]
-      - 🇮🇩 印尼 103.158.97.243:1080 [SOCKS5]
-      - 🇻🇳 越南 115.74.200.4:1080 [SOCKS5]
-      - 🇦🇹 奥地利 194.182.187.78:1080 [SOCKS5]
-      - 🇷🇺 俄罗斯 82.116.60.184:1080 [SOCKS5]
+      - 🇻🇳 越南 27.69.71.254:1033 [SOCKS5]
+      - 🇻🇳 越南 27.69.70.18:1073 [SOCKS5]
+      - 🇵🇰 巴基斯坦 27.54.121.90:1080 [SOCKS5]
       - 🇭🇰 香港 123.58.219.171:10808 [SOCKS5]
-      - 🇰🇭 柬埔寨 203.189.135.105:1080 [SOCKS5]
+      - 🇻🇳 越南 171.253.90.204:1041 [SOCKS5]
+      - 🇻🇳 越南 171.253.93.127:1092 [SOCKS5]
+      - 🇻🇳 越南 171.253.90.204:1109 [SOCKS5]
+      - 🇵🇰 巴基斯坦 182.184.30.96:1080 [SOCKS5]
+      - 🇱🇻 拉脱维亚 195.13.182.211:8080 [SOCKS5]
+      - 🇰🇷 韩国 121.169.46.116:1090 [SOCKS5]
+      - 🇺🇸 美国 20.83.154.79:7070 [SOCKS5]
+      - 🇬🇧 英国 134.209.29.120:1080 [SOCKS5]
       - 🇬🇧 英国 194.180.158.62:1080 [SOCKS5]
-      - 🇷🇺 俄罗斯 109.194.174.104:1080 [SOCKS5]
-      - 🇷🇺 俄罗斯 91.185.49.22:1080 [SOCKS5]
-      - 🇯🇵 日本 101.36.104.46:10808 [SOCKS5]
-      - 🇩🇪 德国 2.28.105.45:8888 [SOCKS5]
-      - 🇵🇱 波兰 57.128.249.250:9052 [SOCKS5]
-      - 🇩🇪 德国 88.198.69.51:1111 [SOCKS5]
-      - 🇩🇪 德国 49.13.22.249:10808 [SOCKS5]
-      - 🇩🇪 德国 91.107.179.68:10809 [SOCKS5]
-      - 🇳🇱 荷兰 129.101.121.240:8080 [SOCKS5]
-      - 🇩🇪 德国 88.198.69.51:1090 [SOCKS5]
-      - 🇰🇷 韩国 183.106.215.208:1080 [SOCKS5]
-      - 🇹🇷 土耳其 87.76.138.49:1080 [SOCKS5]
-      - 🇮🇩 印尼 103.158.96.36:1080 [SOCKS5]
+      - 🇰🇭 柬埔寨 124.248.177.44:1080 [SOCKS5]
+      - 🇺🇸 美国 138.2.216.186:1080 [SOCKS5]
+      - 🇻🇳 越南 171.253.90.204:1098 [SOCKS5]
+      - 🇮🇩 印尼 223.25.109.146:8199 [SOCKS5]
+      - 🇷🇺 俄罗斯 212.46.215.90:1080 [SOCKS5]
+      - 🇸🇬 新加坡 128.199.202.122:1080 [SOCKS5]
+      - 🇵🇱 波兰 109.95.175.64:1080 [SOCKS5]
+      - 🇮🇳 印度 139.59.1.14:1080 [SOCKS5]
+      - 🇻🇳 越南 171.253.90.204:1064 [SOCKS5]
+      - 🇭🇰 香港 103.119.1.160:5555 [SOCKS5]
+      - 🇺🇸 美国 208.92.216.54:1080 [SOCKS5]
+      - 🇩🇪 德国 46.232.249.209:40001 [SOCKS5]
+      - 🇷🇺 俄罗斯 45.150.9.155:40000 [SOCKS5]
+      - 🇷🇴 罗马尼亚 185.100.85.64:1080 [SOCKS5]
       - 🇩🇪 德国 49.13.22.249:10805 [SOCKS5]
+      - 🇮🇩 印尼 103.236.190.197:1080 [SOCKS5]
+      - 🇹🇷 土耳其 87.76.138.49:1080 [SOCKS5]
       - 🇺🇸 美国 64.62.182.172:1080 [SOCKS5]
+      - 🇰🇷 韩国 183.106.215.208:1080 [SOCKS5]
+      - 🇷🇺 俄罗斯 93.100.74.173:8088 [SOCKS5]
+      - 🇷🇺 俄罗斯 37.9.4.101:1088 [SOCKS5]
+      - 🇵🇭 菲律宾 180.191.232.80:3128 [HTTP]
+      - 🇨🇴 哥伦比亚 181.143.145.98:8080 [HTTP]
+      - 🇮🇩 印尼 115.85.88.18:8080 [HTTP]
+      - 🇮🇩 印尼 113.192.48.82:8080 [HTTP]
+      - 🇹🇭 泰国 171.5.166.56:3128 [HTTP]
+      - 🇵🇭 菲律宾 180.191.100.63:5050 [HTTP]
+      - 🇵🇭 菲律宾 112.205.218.84:3128 [HTTP]
+      - 🇵🇭 菲律宾 112.211.134.23:3128 [HTTP]
+      - 🇻🇳 越南 116.104.52.59:2073 [HTTP]
+      - 🇹🇭 泰国 49.231.230.126:3128 [HTTP]
+      - 🇵🇭 菲律宾 180.190.222.13:8082 [HTTP]
+      - 🇻🇳 越南 180.93.35.192:3128 [HTTP]
+      - 🇵🇭 菲律宾 180.191.230.115:3128 [HTTP]
+      - 🇻🇳 越南 14.172.88.126:8080 [HTTP]
+      - 🇻🇳 越南 58.186.53.15:3128 [HTTP]
+      - 🇮🇩 印尼 36.94.149.149:8090 [HTTP]
+      - 🇵🇭 菲律宾 180.191.153.87:5050 [HTTP]
+      - 🇵🇭 菲律宾 112.203.60.86:3128 [HTTP]
+      - 🇮🇩 印尼 43.173.7.53:3128 [HTTP]
+      - 🇻🇳 越南 171.253.93.127:2052 [HTTP]
+      - 🇻🇳 越南 116.104.52.59:2033 [HTTP]
+      - 🇲🇽 墨西哥 206.135.80.194:999 [HTTP]
+      - 🇺🇸 美国 50.238.106.26:3128 [HTTP]
+      - 🇻🇳 越南 171.253.91.148:2052 [HTTP]
+      - 🇮🇩 印尼 103.171.240.95:8090 [HTTP]
+      - 🇵🇭 菲律宾 124.83.118.108:8082 [HTTP]
+      - 🇻🇳 越南 171.253.93.127:2061 [HTTP]
+      - 🇮🇩 印尼 118.136.142.110:8080 [HTTP]
+      - 🇩🇪 德国 43.157.59.157:3128 [HTTP]
+      - 🇭🇰 香港 43.161.205.36:80 [HTTP]
+      - 🇭🇰 香港 176.111.37.5:39811 [HTTP]
+      - 🇵🇭 菲律宾 180.191.141.150:8181 [HTTP]
+      - 🇭🇰 香港 45.155.226.177:3128 [HTTP]
+      - 🇨🇭 瑞士 185.191.239.248:3128 [HTTP]
+      - 🇸🇪 瑞典 31.77.18.217:10000 [HTTP]
+      - 🇵🇭 菲律宾 122.54.141.104:5050 [HTTP]
+      - 🇷🇺 俄罗斯 193.124.33.31:2052 [HTTP]
+      - 🇹🇭 泰国 118.173.233.203:443 [HTTP]
+      - 🇮🇩 印尼 114.9.29.166:8080 [HTTP]
+      - 🇮🇳 印度 111.92.88.27:3128 [HTTP]
+      - 🇹🇭 泰国 125.25.167.176:80 [HTTP]
+      - 🇵🇭 菲律宾 112.203.116.237:8082 [HTTP]
+      - 🇨🇭 瑞士 34.65.99.32:3128 [HTTP]
+      - 🇮🇩 印尼 175.111.96.157:3128 [HTTP]
+      - 🇻🇳 越南 113.160.241.196:19132 [HTTP]
+      - 🇻🇳 越南 14.224.181.172:8080 [HTTP]
+      - 🇮🇳 印度 20.235.56.94:8080 [HTTP]
+      - 🇦🇺 澳大利亚 210.8.69.103:808 [HTTP]
+      - 🇺🇸 美国 138.68.60.8:3128 [HTTP]
+      - 🇬🇧 英国 134.209.29.120:3128 [HTTP]
+      - 🇨🇭 瑞士 194.182.163.117:3128 [HTTP]
+      - 🇦🇺 澳大利亚 61.29.96.146:8000 [HTTP]
+      - 🇻🇳 越南 113.161.59.136:8080 [HTTP]
+      - 🇹🇭 泰国 101.109.77.187:3128 [HTTP]
+      - 🇹🇭 泰国 101.51.121.149:80 [HTTP]
+      - 🇮🇩 印尼 118.99.86.124:8080 [HTTP]
+      - 🇨🇴 哥伦比亚 158.247.125.5:9443 [HTTP]
+      - 🇻🇳 越南 171.253.91.148:2109 [HTTP]
+      - 🇮🇩 印尼 103.176.96.179:8090 [HTTP]
+      - 🌐 海外 41.159.154.43:3128 [HTTP]
+      - 🇵🇰 巴基斯坦 119.63.130.153:8080 [HTTP]
+      - 🇯🇵 日本 139.162.78.109:8080 [HTTP]
+      - 🇹🇭 泰国 182.52.229.165:8080 [HTTP]
+      - 🇯🇵 日本 172.233.72.239:3128 [HTTP]
+      - 🇳🇱 荷兰 164.92.150.113:3128 [HTTP]
+      - 🇺🇸 美国 165.154.162.73:8888 [HTTP]
+      - 🇨🇦 加拿大 159.203.61.169:3128 [HTTP]
+      - 🇩🇪 德国 161.35.70.249:80 [HTTP]
+      - 🇧🇩 孟加拉 116.206.61.254:9104 [HTTP]
+      - 🇸🇦 沙特阿拉伯 130.110.103.245:3128 [HTTP]
+      - 🇺🇸 美国 209.97.150.167:3128 [HTTP]
+      - 🇪🇸 西班牙 5.22.217.168:3128 [HTTP]
+      - 🇫🇮 芬兰 65.109.184.151:8443 [HTTP]
+      - 🇺🇸 美国 34.43.46.91:443 [HTTP]
+      - 🇺🇸 美国 34.43.46.91:80 [HTTP]
+      - 🇺🇸 美国 216.125.18.67:3128 [HTTP]
+      - 🇵🇰 巴基斯坦 111.119.162.248:10933 [HTTP]
+      - 🇬🇧 英国 34.105.252.3:3128 [HTTP]
+      - 🇫🇷 法国 51.68.102.5:3128 [HTTP]
+      - 🇯🇵 日本 154.92.133.66:8080 [HTTP]
+      - 🇸🇬 新加坡 4.144.146.21:80 [HTTP]
+      - 🇵🇰 巴基斯坦 111.119.162.248:10958 [HTTP]
+      - 🇵🇰 巴基斯坦 111.119.162.248:10924 [HTTP]
+      - 🇵🇰 巴基斯坦 111.119.162.248:10960 [HTTP]
+      - 🇩🇪 德国 46.232.249.209:40001 [HTTP]
+      - 🇵🇰 巴基斯坦 111.119.162.248:10927 [HTTP]
+      - 🇷🇺 俄罗斯 84.22.132.84:2080 [HTTP]
+      - 🇨🇲 喀麦隆 102.244.78.61:8081 [HTTP]
+      - 🇨🇲 喀麦隆 102.244.78.61:8086 [HTTP]
 
 rules:
   - MATCH,🚀 节点选择
